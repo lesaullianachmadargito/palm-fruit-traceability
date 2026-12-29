@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Asal buah sawit petani | Les' Aullian Achmad Argito</title>
+<meta name="description" content="Memeriksa asal buah sawit dari 253 petak petani fiktif dengan citra satelit asli, data timbangan, dan syarat ISPO pekebun.">
+<meta name="theme-color" content="#1c2a63">
+<link rel="icon" href="img/ikon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sofia+Sans+Semi+Condensed:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="lib/maplibre-gl.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="lewati" href="#hukum">Lewati peta</a>
+<main>
+<section class="buka" aria-label="Peta petak">
+  <div class="cerita">
+    <h1>Alarm satelit menolak 100 petak. 47 di antaranya boleh diterima.</h1>
+    <p>Satu pabrik membeli buah dari 253 petak petani lewat delapan pengepul. Halaman ini memeriksa dari petak mana buah itu datang, lalu menentukan petak mana yang perlu dikunjungi.</p>
+    <ol id="langkah"></ol>
+    <p class="fiktif">Citra dan lapisan satelitnya asli. Petani, petak, desa, dan timbangannya fiktif.</p>
+  </div>
+  <div class="bingkai">
+    <div id="peta" role="application" aria-label="Peta petak di atas citra satelit"></div>
+    <div class="kendali">
+      <div id="desa" role="group" aria-label="Pindah ke desa"></div>
+      <div id="citra" role="group" aria-label="Tahun citra"></div>
+    </div>
+    <div class="kunci" id="kunci"></div>
+    <aside id="karcis" hidden aria-live="polite"></aside>
+  </div>
+</section>
+<section id="hukum" class="isi"></section>
+<section id="timbang" class="isi"></section>
+<section id="kunjungan" class="isi"></section>
+<section id="kelompok" class="isi"></section>
+<section id="pesan" class="isi"></section>
+<section id="berkas" class="isi"></section>
+</main>
+<footer><p>Les' Aullian Achmad Argito, S.T.P.</p><p><a href="https://lesaullianachmadargito.github.io/">Portofolio lain</a> <a href="https://www.linkedin.com/in/lesaullianachmadargito">LinkedIn</a> <a href="https://github.com/lesaullianachmadargito/palm-fruit-traceability">Kode dan data</a></p></footer>
+<div id="tip" hidden></div>
+<script src="lib/maplibre-gl.js"></script>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

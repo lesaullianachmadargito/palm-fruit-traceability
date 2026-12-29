@@ -1,0 +1,254 @@
+id,desa,pengepul,jenis_lokasi,luas_lapor_ha,kawasan,surat_tanah,stdb,sppl
+P001,Tanjung Merbau,Pengepul A,Poligon,2.07,APL,SHM,Ada,Ada
+P002,Sungai Gelam,Pengepul F,Poligon,2.69,APL,SKT desa,Ada,Ada
+P003,Rantau Pinang,Pengepul H,Poligon,4.33,APL,SHM,Ada,Ada
+P004,Batu Kelapa,Pengepul F,Poligon,1.07,APL,SHM,Belum,Ada
+P005,Lubuk Meranti,Pengepul G,Poligon,1.77,APL,SHM,Ada,Ada
+P006,Tanjung Merbau,Pengepul B,Poligon,1.27,APL,SKT desa,Ada,Ada
+P007,Sungai Gelam,Pengepul A,Poligon,1.81,APL,SHM,Belum,Belum
+P008,Rantau Pinang,Pengepul F,Poligon,3.33,APL,SHM,Ada,Ada
+P009,Batu Kelapa,Pengepul A,Poligon,3.17,APL,SHM,Belum,Belum
+P010,Lubuk Meranti,Pengepul A,Poligon,1.55,Hutan produksi,Tidak ada,Belum,Ada
+P011,Tanjung Merbau,Pengepul C,Poligon,2.5,Hutan produksi,SKT desa,Belum,Belum
+P012,Sungai Gelam,Pengepul D,Poligon,0.96,APL,SKT desa,Ada,Ada
+P013,Rantau Pinang,Pengepul G,Poligon,4.5,APL,SKT desa,Belum,Ada
+P014,Batu Kelapa,Pengepul F,Poligon,1.84,APL,SHM,Belum,Belum
+P015,Lubuk Meranti,Pengepul D,Poligon,3.17,APL,SKT desa,Belum,Belum
+P016,Tanjung Merbau,Pengepul D,Poligon,1.07,APL,SKT desa,Ada,Ada
+P017,Sungai Gelam,Pengepul A,Poligon,1.27,APL,SHM,Ada,Ada
+P018,Rantau Pinang,Pengepul F,Poligon,2.95,APL,SHM,Belum,Belum
+P019,Batu Kelapa,Pengepul E,Titik,2.47,APL,SKT desa,Belum,Belum
+P020,Lubuk Meranti,Pengepul B,Poligon,1.59,APL,SHM,Ada,Ada
+P021,Tanjung Merbau,Pengepul E,Poligon,3.34,APL,SKT desa,Belum,Belum
+P022,Sungai Gelam,Pengepul E,Titik,2.14,APL,SKT desa,Ada,Ada
+P023,Rantau Pinang,Pengepul A,Poligon,2.78,APL,SHM,Ada,Belum
+P024,Batu Kelapa,Pengepul E,Poligon,1.78,APL,SKT desa,Belum,Belum
+P025,Lubuk Meranti,Pengepul A,Titik,2.48,APL,SHM,Belum,Belum
+P026,Tanjung Merbau,Pengepul F,Poligon,1.19,APL,SKT desa,Ada,Belum
+P027,Sungai Gelam,Pengepul A,Poligon,1.49,APL,Tidak ada,Belum,Belum
+P028,Rantau Pinang,Pengepul C,Poligon,1.3,APL,SHM,Ada,Belum
+P029,Batu Kelapa,Pengepul G,Poligon,3.99,APL,SKT desa,Belum,Belum
+P030,Lubuk Meranti,Pengepul A,Poligon,0.98,APL,Tidak ada,Belum,Belum
+P031,Tanjung Merbau,Pengepul G,Poligon,2.09,APL,Tidak ada,Belum,Belum
+P032,Sungai Gelam,Pengepul C,Poligon,0.82,APL,SHM,Ada,Belum
+P033,Rantau Pinang,Pengepul C,Poligon,3.5,APL,SHM,Belum,Belum
+P034,Batu Kelapa,Pengepul H,Poligon,1.16,APL,SKT desa,Ada,Ada
+P035,Lubuk Meranti,Pengepul H,Titik,2.58,Hutan produksi,SKT desa,Belum,Ada
+P036,Tanjung Merbau,Pengepul H,Poligon,1.14,APL,SHM,Belum,Belum
+P037,Sungai Gelam,Pengepul A,Poligon,2.73,APL,SKT desa,Belum,Belum
+P038,Rantau Pinang,Pengepul D,Poligon,1.55,APL,SKT desa,Belum,Belum
+P039,Batu Kelapa,Pengepul D,Poligon,1.59,APL,SKT desa,Ada,Ada
+P040,Lubuk Meranti,Pengepul A,Titik,2.01,APL,SKT desa,Belum,Belum
+P041,Tanjung Merbau,Pengepul A,Titik,2.16,APL,SKT desa,Ada,Ada
+P042,Sungai Gelam,Pengepul A,Poligon,0.92,APL,SHM,Belum,Ada
+P043,Rantau Pinang,Pengepul A,Poligon,1.64,APL,SKT desa,Belum,Belum
+P044,Batu Kelapa,Pengepul C,Poligon,1.16,APL,SHM,Ada,Belum
+P045,Lubuk Meranti,Pengepul C,Titik,1.22,APL,SHM,Ada,Ada
+P046,Tanjung Merbau,Pengepul B,Poligon,2.83,APL,SHM,Ada,Belum
+P047,Sungai Gelam,Pengepul C,Poligon,1.57,APL,SKT desa,Belum,Belum
+P048,Rantau Pinang,Pengepul H,Poligon,3.09,APL,SHM,Belum,Belum
+P049,Batu Kelapa,Pengepul F,Poligon,2.02,APL,SHM,Belum,Belum
+P050,Lubuk Meranti,Pengepul A,Poligon,0.81,Hutan produksi,Tidak ada,Belum,Belum
+P051,Tanjung Merbau,Pengepul C,Poligon,1.71,APL,SKT desa,Belum,Belum
+P052,Sungai Gelam,Pengepul B,Poligon,0.85,APL,SKT desa,Ada,Ada
+P053,Rantau Pinang,Pengepul A,Poligon,1.61,APL,SKT desa,Ada,Belum
+P054,Batu Kelapa,Pengepul C,Poligon,1.7,APL,Tidak ada,Belum,Belum
+P055,Lubuk Meranti,Pengepul E,Poligon,1.64,APL,SKT desa,Belum,Belum
+P056,Tanjung Merbau,Pengepul D,Poligon,4.18,APL,SKT desa,Belum,Belum
+P057,Sungai Gelam,Pengepul A,Poligon,1.98,APL,SKT desa,Belum,Belum
+P058,Rantau Pinang,Pengepul C,Poligon,3.4,Hutan produksi,Tidak ada,Belum,Belum
+P059,Batu Kelapa,Pengepul D,Poligon,1.06,APL,Tidak ada,Belum,Ada
+P060,Lubuk Meranti,Pengepul H,Poligon,2.2,APL,SKT desa,Belum,Belum
+P061,Tanjung Merbau,Pengepul E,Poligon,1.77,Hutan produksi,Tidak ada,Belum,Ada
+P062,Sungai Gelam,Pengepul F,Poligon,1.99,APL,SKT desa,Ada,Ada
+P063,Rantau Pinang,Pengepul F,Poligon,3.24,APL,SKT desa,Ada,Belum
+P064,Batu Kelapa,Pengepul E,Poligon,0.79,APL,SHM,Belum,Belum
+P065,Lubuk Meranti,Pengepul B,Poligon,3.42,APL,SKT desa,Belum,Belum
+P066,Tanjung Merbau,Pengepul F,Poligon,1.85,APL,SHM,Ada,Ada
+P067,Sungai Gelam,Pengepul A,Poligon,1.2,APL,SHM,Belum,Belum
+P068,Rantau Pinang,Pengepul A,Poligon,2.61,APL,SKT desa,Ada,Ada
+P069,Batu Kelapa,Pengepul A,Poligon,2.23,APL,SKT desa,Ada,Belum
+P070,Lubuk Meranti,Pengepul A,Poligon,0.94,APL,SHM,Ada,Belum
+P071,Tanjung Merbau,Pengepul G,Poligon,2.04,Hutan produksi,SKT desa,Belum,Belum
+P072,Sungai Gelam,Pengepul F,Poligon,1.82,APL,SKT desa,Ada,Ada
+P073,Rantau Pinang,Pengepul H,Poligon,1.06,APL,SHM,Belum,Belum
+P074,Batu Kelapa,Pengepul C,Poligon,2.74,APL,SKT desa,Belum,Ada
+P075,Lubuk Meranti,Pengepul B,Poligon,3.09,APL,SHM,Belum,Belum
+P076,Tanjung Merbau,Pengepul H,Poligon,2.16,Hutan produksi,SKT desa,Belum,Belum
+P077,Sungai Gelam,Pengepul B,Poligon,2.53,Hutan produksi,SKT desa,Belum,Belum
+P078,Rantau Pinang,Pengepul D,Poligon,1.31,APL,SHM,Belum,Belum
+P079,Batu Kelapa,Pengepul D,Poligon,2.94,APL,SHM,Belum,Belum
+P080,Lubuk Meranti,Pengepul E,Poligon,1.68,APL,Tidak ada,Belum,Belum
+P081,Tanjung Merbau,Pengepul A,Poligon,1.27,Hutan produksi,SKT desa,Belum,Belum
+P082,Sungai Gelam,Pengepul E,Poligon,1.79,APL,SHM,Belum,Belum
+P083,Rantau Pinang,Pengepul A,Poligon,0.8,APL,SKT desa,Ada,Ada
+P084,Batu Kelapa,Pengepul D,Poligon,2.8,APL,SKT desa,Belum,Ada
+P085,Lubuk Meranti,Pengepul C,Poligon,1.83,APL,SHM,Ada,Belum
+P086,Tanjung Merbau,Pengepul B,Poligon,0.93,APL,SHM,Ada,Ada
+P087,Sungai Gelam,Pengepul A,Poligon,3.76,APL,SKT desa,Belum,Belum
+P088,Rantau Pinang,Pengepul F,Poligon,1.97,APL,SHM,Ada,Belum
+P089,Batu Kelapa,Pengepul D,Poligon,2.1,APL,SKT desa,Belum,Belum
+P090,Lubuk Meranti,Pengepul D,Poligon,1.51,APL,SKT desa,Belum,Belum
+P091,Tanjung Merbau,Pengepul C,Poligon,2.2,APL,SKT desa,Ada,Belum
+P092,Sungai Gelam,Pengepul G,Titik,1.72,APL,SHM,Belum,Belum
+P093,Rantau Pinang,Pengepul D,Poligon,1.52,APL,SHM,Ada,Belum
+P094,Batu Kelapa,Pengepul F,Poligon,3.21,APL,SHM,Belum,Belum
+P095,Lubuk Meranti,Pengepul E,Poligon,2.1,APL,Tidak ada,Belum,Belum
+P096,Tanjung Merbau,Pengepul D,Poligon,1.85,APL,SHM,Belum,Ada
+P097,Sungai Gelam,Pengepul A,Poligon,1.57,APL,SHM,Belum,Belum
+P098,Rantau Pinang,Pengepul A,Titik,2.17,APL,SKT desa,Belum,Belum
+P099,Batu Kelapa,Pengepul E,Titik,1.79,APL,SHM,Belum,Belum
+P100,Lubuk Meranti,Pengepul C,Poligon,2.0,APL,Tidak ada,Belum,Ada
+P101,Tanjung Merbau,Pengepul E,Poligon,2.02,APL,SHM,Ada,Ada
+P102,Sungai Gelam,Pengepul G,Poligon,2.14,APL,SKT desa,Ada,Belum
+P103,Rantau Pinang,Pengepul B,Poligon,3.03,APL,SHM,Belum,Belum
+P104,Batu Kelapa,Pengepul A,Poligon,1.58,Hutan produksi,Tidak ada,Belum,Belum
+P105,Lubuk Meranti,Pengepul C,Poligon,1.81,APL,SKT desa,Belum,Belum
+P106,Tanjung Merbau,Pengepul F,Poligon,1.34,APL,SHM,Ada,Ada
+P107,Sungai Gelam,Pengepul A,Poligon,4.86,APL,SHM,Ada,Belum
+P108,Rantau Pinang,Pengepul G,Poligon,3.19,APL,SKT desa,Ada,Ada
+P109,Batu Kelapa,Pengepul G,Poligon,1.82,APL,SHM,Ada,Belum
+P110,Lubuk Meranti,Pengepul A,Poligon,4.95,APL,Tidak ada,Ada,Belum
+P111,Tanjung Merbau,Pengepul G,Poligon,2.03,APL,SHM,Ada,Ada
+P112,Sungai Gelam,Pengepul B,Titik,1.26,APL,Tidak ada,Belum,Belum
+P113,Rantau Pinang,Pengepul F,Poligon,1.69,Hutan produksi,SHM,Belum,Belum
+P114,Batu Kelapa,Pengepul G,Poligon,1.62,APL,SKT desa,Ada,Belum
+P115,Lubuk Meranti,Pengepul E,Titik,1.25,APL,SKT desa,Belum,Ada
+P116,Tanjung Merbau,Pengepul H,Poligon,1.8,APL,SKT desa,Ada,Ada
+P117,Sungai Gelam,Pengepul F,Poligon,2.79,APL,SKT desa,Ada,Ada
+P118,Rantau Pinang,Pengepul G,Poligon,2.76,APL,SKT desa,Ada,Belum
+P119,Batu Kelapa,Pengepul D,Poligon,0.88,APL,SHM,Belum,Belum
+P120,Lubuk Meranti,Pengepul E,Poligon,1.12,APL,SKT desa,Ada,Ada
+P121,Tanjung Merbau,Pengepul A,Poligon,1.17,APL,SKT desa,Ada,Belum
+P122,Sungai Gelam,Pengepul F,Poligon,1.6,APL,SHM,Belum,Belum
+P123,Rantau Pinang,Pengepul B,Titik,2.93,APL,SKT desa,Ada,Ada
+P124,Batu Kelapa,Pengepul A,Poligon,2.96,APL,SHM,Belum,Belum
+P125,Lubuk Meranti,Pengepul G,Poligon,2.35,APL,SKT desa,Ada,Ada
+P126,Tanjung Merbau,Pengepul B,Poligon,2.09,APL,Tidak ada,Belum,Belum
+P127,Sungai Gelam,Pengepul D,Poligon,2.1,APL,SHM,Ada,Ada
+P128,Rantau Pinang,Pengepul B,Titik,2.58,APL,SHM,Belum,Belum
+P129,Batu Kelapa,Pengepul H,Poligon,3.51,APL,SHM,Belum,Belum
+P130,Lubuk Meranti,Pengepul G,Poligon,1.11,Hutan produksi,SKT desa,Belum,Belum
+P131,Tanjung Merbau,Pengepul C,Poligon,1.61,Hutan produksi,SKT desa,Belum,Belum
+P132,Sungai Gelam,Pengepul D,Poligon,1.51,APL,SKT desa,Ada,Ada
+P133,Rantau Pinang,Pengepul F,Poligon,2.77,APL,SKT desa,Belum,Belum
+P134,Batu Kelapa,Pengepul F,Poligon,3.0,APL,Tidak ada,Belum,Belum
+P135,Lubuk Meranti,Pengepul B,Poligon,2.42,APL,SKT desa,Belum,Belum
+P136,Tanjung Merbau,Pengepul D,Poligon,1.04,APL,SHM,Ada,Belum
+P137,Sungai Gelam,Pengepul C,Poligon,1.32,APL,Tidak ada,Belum,Belum
+P138,Rantau Pinang,Pengepul G,Poligon,2.06,Hutan produksi,Tidak ada,Belum,Ada
+P139,Batu Kelapa,Pengepul C,Poligon,2.38,APL,SHM,Belum,Belum
+P140,Lubuk Meranti,Pengepul D,Poligon,2.42,Hutan produksi,Tidak ada,Belum,Belum
+P141,Tanjung Merbau,Pengepul E,Poligon,2.9,APL,SHM,Belum,Belum
+P142,Sungai Gelam,Pengepul B,Poligon,1.72,APL,SHM,Belum,Ada
+P143,Rantau Pinang,Pengepul F,Poligon,1.29,APL,SKT desa,Belum,Belum
+P144,Batu Kelapa,Pengepul B,Poligon,5.16,APL,SKT desa,Ada,Belum
+P145,Lubuk Meranti,Pengepul B,Poligon,1.3,APL,SHM,Ada,Ada
+P146,Tanjung Merbau,Pengepul F,Titik,2.07,APL,SKT desa,Ada,Belum
+P147,Sungai Gelam,Pengepul H,Poligon,2.21,Hutan produksi,Tidak ada,Belum,Belum
+P148,Rantau Pinang,Pengepul H,Poligon,1.39,APL,Tidak ada,Belum,Belum
+P149,Batu Kelapa,Pengepul F,Poligon,1.52,APL,SHM,Ada,Belum
+P150,Lubuk Meranti,Pengepul E,Poligon,2.13,APL,SHM,Ada,Ada
+P151,Tanjung Merbau,Pengepul G,Titik,3.01,APL,SKT desa,Ada,Ada
+P152,Sungai Gelam,Pengepul A,Poligon,2.68,APL,SKT desa,Ada,Ada
+P153,Rantau Pinang,Pengepul C,Poligon,2.88,APL,SKT desa,Ada,Ada
+P154,Batu Kelapa,Pengepul F,Poligon,2.84,APL,SKT desa,Ada,Ada
+P155,Lubuk Meranti,Pengepul F,Poligon,1.79,APL,SHM,Belum,Belum
+P156,Tanjung Merbau,Pengepul H,Poligon,2.62,APL,Tidak ada,Belum,Belum
+P157,Sungai Gelam,Pengepul C,Poligon,4.3,APL,SHM,Belum,Belum
+P158,Rantau Pinang,Pengepul A,Poligon,2.28,APL,SKT desa,Belum,Belum
+P159,Batu Kelapa,Pengepul B,Poligon,2.02,APL,SKT desa,Ada,Belum
+P160,Lubuk Meranti,Pengepul E,Poligon,2.04,APL,SHM,Belum,Belum
+P161,Tanjung Merbau,Pengepul A,Poligon,0.91,APL,SHM,Belum,Belum
+P162,Sungai Gelam,Pengepul A,Poligon,3.32,APL,SHM,Belum,Belum
+P163,Rantau Pinang,Pengepul C,Poligon,1.21,Hutan produksi,Tidak ada,Belum,Belum
+P164,Batu Kelapa,Pengepul A,Titik,1.68,APL,SKT desa,Belum,Belum
+P165,Lubuk Meranti,Pengepul A,Poligon,3.16,Hutan produksi,Tidak ada,Belum,Belum
+P166,Tanjung Merbau,Pengepul B,Poligon,5.1,Hutan produksi,Tidak ada,Belum,Belum
+P167,Sungai Gelam,Pengepul A,Poligon,1.19,APL,SHM,Ada,Ada
+P168,Rantau Pinang,Pengepul H,Poligon,2.14,APL,SKT desa,Ada,Ada
+P169,Batu Kelapa,Pengepul E,Poligon,1.1,APL,SHM,Ada,Ada
+P170,Lubuk Meranti,Pengepul A,Poligon,1.35,APL,SHM,Belum,Belum
+P171,Tanjung Merbau,Pengepul C,Poligon,1.15,APL,SKT desa,Belum,Belum
+P172,Sungai Gelam,Pengepul H,Poligon,1.49,APL,SHM,Belum,Belum
+P173,Rantau Pinang,Pengepul A,Poligon,4.0,APL,SKT desa,Belum,Belum
+P174,Batu Kelapa,Pengepul E,Poligon,1.82,APL,SHM,Belum,Belum
+P175,Lubuk Meranti,Pengepul E,Poligon,2.0,APL,Tidak ada,Belum,Ada
+P176,Tanjung Merbau,Pengepul D,Poligon,3.23,APL,SKT desa,Ada,Belum
+P177,Sungai Gelam,Pengepul G,Poligon,3.14,APL,Tidak ada,Ada,Belum
+P178,Rantau Pinang,Pengepul H,Poligon,4.45,APL,SKT desa,Belum,Belum
+P179,Batu Kelapa,Pengepul B,Poligon,1.93,APL,SHM,Belum,Belum
+P180,Lubuk Meranti,Pengepul G,Poligon,1.04,Hutan produksi,SKT desa,Belum,Ada
+P181,Tanjung Merbau,Pengepul E,Poligon,3.43,APL,SHM,Belum,Belum
+P182,Sungai Gelam,Pengepul B,Poligon,2.48,APL,SKT desa,Ada,Belum
+P183,Rantau Pinang,Pengepul D,Poligon,1.81,APL,SKT desa,Belum,Belum
+P184,Batu Kelapa,Pengepul H,Poligon,0.92,APL,SHM,Belum,Belum
+P185,Lubuk Meranti,Pengepul C,Poligon,2.45,APL,SKT desa,Ada,Belum
+P186,Tanjung Merbau,Pengepul F,Poligon,1.58,APL,SHM,Belum,Belum
+P187,Sungai Gelam,Pengepul A,Poligon,1.17,APL,SKT desa,Belum,Ada
+P188,Rantau Pinang,Pengepul G,Poligon,2.83,Hutan produksi,Tidak ada,Belum,Belum
+P189,Batu Kelapa,Pengepul E,Poligon,1.87,APL,Tidak ada,Belum,Belum
+P190,Lubuk Meranti,Pengepul F,Poligon,3.33,APL,SHM,Ada,Ada
+P191,Tanjung Merbau,Pengepul G,Poligon,3.17,APL,SKT desa,Belum,Belum
+P192,Sungai Gelam,Pengepul A,Poligon,2.14,APL,SHM,Belum,Belum
+P193,Rantau Pinang,Pengepul C,Poligon,0.9,APL,SHM,Ada,Ada
+P194,Batu Kelapa,Pengepul C,Poligon,1.8,APL,SKT desa,Ada,Belum
+P195,Lubuk Meranti,Pengepul G,Poligon,2.76,APL,SKT desa,Ada,Ada
+P196,Tanjung Merbau,Pengepul H,Poligon,2.74,APL,SKT desa,Ada,Ada
+P197,Sungai Gelam,Pengepul A,Poligon,3.61,APL,SKT desa,Belum,Belum
+P198,Rantau Pinang,Pengepul A,Poligon,1.13,APL,Tidak ada,Belum,Ada
+P199,Batu Kelapa,Pengepul E,Poligon,1.79,APL,SKT desa,Belum,Belum
+P200,Lubuk Meranti,Pengepul F,Poligon,1.43,APL,SKT desa,Belum,Belum
+P201,Tanjung Merbau,Pengepul A,Poligon,1.82,APL,SKT desa,Ada,Belum
+P202,Sungai Gelam,Pengepul C,Poligon,1.2,APL,SHM,Belum,Belum
+P203,Rantau Pinang,Pengepul D,Poligon,1.53,APL,SHM,Ada,Ada
+P204,Batu Kelapa,Pengepul A,Poligon,3.13,APL,SKT desa,Ada,Ada
+P205,Lubuk Meranti,Pengepul C,Poligon,1.0,Hutan produksi,Tidak ada,Belum,Belum
+P206,Tanjung Merbau,Pengepul B,Poligon,1.55,APL,SHM,Belum,Belum
+P207,Sungai Gelam,Pengepul C,Poligon,4.2,APL,SKT desa,Belum,Belum
+P208,Rantau Pinang,Pengepul D,Poligon,3.81,APL,SKT desa,Ada,Belum
+P209,Batu Kelapa,Pengepul A,Poligon,2.82,APL,SKT desa,Belum,Belum
+P210,Lubuk Meranti,Pengepul B,Poligon,2.46,Hutan produksi,Tidak ada,Belum,Ada
+P211,Tanjung Merbau,Pengepul C,Poligon,1.0,APL,SKT desa,Belum,Ada
+P212,Sungai Gelam,Pengepul D,Poligon,1.95,APL,SKT desa,Belum,Belum
+P213,Rantau Pinang,Pengepul B,Titik,0.77,APL,SHM,Belum,Belum
+P214,Batu Kelapa,Pengepul A,Poligon,1.33,APL,SHM,Ada,Belum
+P215,Lubuk Meranti,Pengepul B,Titik,1.27,APL,SKT desa,Belum,Belum
+P216,Tanjung Merbau,Pengepul D,Poligon,1.22,APL,SHM,Ada,Belum
+P217,Sungai Gelam,Pengepul F,Poligon,2.11,APL,SKT desa,Belum,Belum
+P218,Rantau Pinang,Pengepul C,Poligon,2.57,APL,SHM,Ada,Ada
+P219,Batu Kelapa,Pengepul H,Poligon,1.93,APL,SHM,Belum,Belum
+P220,Lubuk Meranti,Pengepul D,Titik,1.97,APL,SHM,Ada,Belum
+P221,Tanjung Merbau,Pengepul E,Poligon,1.58,APL,SKT desa,Belum,Belum
+P222,Sungai Gelam,Pengepul F,Poligon,2.11,APL,SHM,Ada,Ada
+P223,Rantau Pinang,Pengepul A,Poligon,2.27,APL,SHM,Belum,Belum
+P224,Batu Kelapa,Pengepul B,Poligon,1.6,APL,SHM,Belum,Ada
+P225,Lubuk Meranti,Pengepul E,Poligon,1.36,APL,SHM,Belum,Belum
+P226,Tanjung Merbau,Pengepul F,Poligon,0.86,APL,Tidak ada,Belum,Belum
+P227,Sungai Gelam,Pengepul D,Poligon,1.35,Hutan produksi,SKT desa,Belum,Ada
+P228,Rantau Pinang,Pengepul A,Poligon,2.36,APL,Tidak ada,Belum,Belum
+P229,Batu Kelapa,Pengepul A,Titik,2.35,APL,SHM,Belum,Belum
+P230,Lubuk Meranti,Pengepul D,Poligon,1.54,Hutan produksi,SKT desa,Belum,Belum
+P231,Tanjung Merbau,Pengepul G,Poligon,2.61,APL,Tidak ada,Belum,Belum
+P232,Sungai Gelam,Pengepul A,Poligon,2.59,APL,SKT desa,Ada,Belum
+P233,Rantau Pinang,Pengepul H,Poligon,2.29,APL,SHM,Belum,Belum
+P234,Batu Kelapa,Pengepul F,Poligon,1.3,APL,Tidak ada,Ada,Ada
+P235,Lubuk Meranti,Pengepul A,Poligon,1.31,APL,SKT desa,Ada,Ada
+P236,Tanjung Merbau,Pengepul H,Poligon,1.93,APL,SKT desa,Ada,Belum
+P237,Sungai Gelam,Pengepul D,Poligon,1.27,APL,SKT desa,Ada,Ada
+P238,Rantau Pinang,Pengepul C,Titik,1.17,APL,SKT desa,Belum,Belum
+P239,Batu Kelapa,Pengepul E,Poligon,5.83,APL,SHM,Belum,Ada
+P240,Lubuk Meranti,Pengepul D,Poligon,1.33,APL,SKT desa,Ada,Ada
+P241,Rantau Pinang,Pengepul F,Poligon,2.22,APL,SHM,Belum,Belum
+P242,Sungai Gelam,Pengepul H,Poligon,2.03,APL,SHM,Ada,Ada
+P243,Batu Kelapa,Pengepul D,Poligon,2.07,APL,SKT desa,Ada,Belum
+P244,Sungai Gelam,Pengepul E,Poligon,3.56,APL,SKT desa,Belum,Belum
+P245,Sungai Gelam,Pengepul E,Poligon,1.47,APL,Tidak ada,Belum,Belum
+P246,Rantau Pinang,Pengepul E,Poligon,2.77,APL,SHM,Ada,Belum
+P247,Tanjung Merbau,Pengepul A,Poligon,2.01,APL,SHM,Ada,Ada
+P248,Batu Kelapa,Pengepul A,Poligon,2.35,APL,SKT desa,Ada,Belum
+P249,Rantau Pinang,Pengepul A,Poligon,2.32,APL,SKT desa,Belum,Belum
+P250,Tanjung Merbau,Pengepul C,Poligon,0.99,APL,SKT desa,Belum,Ada
+P251,Rantau Pinang,Pengepul F,Poligon,1.24,APL,SKT desa,Belum,Belum
+P252,Sungai Gelam,Pengepul C,Poligon,1.34,APL,Tidak ada,Belum,Belum
+P253,Rantau Pinang,Pengepul H,Poligon,2.3,APL,SHM,Belum,Belum

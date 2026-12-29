@@ -1,0 +1,395 @@
+{
+ "petak": 253,
+ "karcis": 5762,
+ "ton": 5586,
+ "alarm": 100,
+ "alarm_ton": 1081,
+ "bukan_bukaan": 55,
+ "buka21": 45,
+ "buka19": 60,
+ "selisih_batas": 15,
+ "alarm_boleh": 47,
+ "cek_tanpa_alarm": 35,
+ "cek": 88,
+ "cek_ton": 1783,
+ "lengkapi": 131,
+ "lengkapi_ton": 3060,
+ "terima": 34,
+ "terima_ton": 742,
+ "sah": 202,
+ "sah_buka": 31,
+ "sah_bebas": 171,
+ "tidak_buka": 14,
+ "tidak_bebas": 37,
+ "volume": 16,
+ "lebih": 492,
+ "lebih_pct": 0.0882,
+ "tiga": 482,
+ "data": {
+  "Tumpang tindih": 14,
+  "Baik": 187,
+  "Titik saja": 22,
+  "Petak ganda": 12,
+  "Koordinat tertukar": 4,
+  "Garis batas bersilang": 5,
+  "Luas tidak cocok": 9
+ },
+ "uji": {
+  "ditanam": 66,
+  "titip_petani": 21,
+  "titip_ton": 671,
+  "ketemu": 15,
+  "salah": 1,
+  "luput": 6
+ },
+ "alasan": {
+  "Tumpang tindih": 14,
+  "Bukaan baru sesudah 2020": 45,
+  "Di kawasan hutan": 26,
+  "Kiriman melebihi kemampuan kebun": 16,
+  "Petak ganda": 12
+ },
+ "kurang": {
+  "STD-B": 156,
+  "SPPL": 173,
+  "Bukti hak tanah": 39,
+  "Titik saja": 22,
+  "Koordinat tertukar": 4,
+  "Garis batas bersilang": 5,
+  "Luas tidak cocok": 9
+ },
+ "hari": [
+  {
+   "desa": "Batu Kelapa",
+   "petak": [
+    "P144",
+    "P049",
+    "P064",
+    "P104",
+    "P169",
+    "P024"
+   ],
+   "ton": 256.6,
+   "hari": 1,
+   "kum": 0.1439
+  },
+  {
+   "desa": "Tanjung Merbau",
+   "petak": [
+    "P141",
+    "P076",
+    "P061",
+    "P191",
+    "P011",
+    "P066"
+   ],
+   "ton": 194.8,
+   "hari": 2,
+   "kum": 0.2531
+  },
+  {
+   "desa": "Lubuk Meranti",
+   "petak": [
+    "P080",
+    "P050",
+    "P060",
+    "P130",
+    "P195",
+    "P145"
+   ],
+   "ton": 183.9,
+   "hari": 3,
+   "kum": 0.3563
+  },
+  {
+   "desa": "Lubuk Meranti",
+   "petak": [
+    "P020",
+    "P140",
+    "P210",
+    "P035",
+    "P205",
+    "P180"
+   ],
+   "ton": 177.2,
+   "hari": 4,
+   "kum": 0.4557
+  },
+  {
+   "desa": "Tanjung Merbau",
+   "petak": [
+    "P001",
+    "P247",
+    "P176",
+    "P211",
+    "P250",
+    "P131"
+   ],
+   "ton": 151.7,
+   "hari": 5,
+   "kum": 0.5407
+  },
+  {
+   "desa": "Sungai Gelam",
+   "petak": [
+    "P182",
+    "P157",
+    "P212",
+    "P137",
+    "P172",
+    "P252"
+   ],
+   "ton": 130.2,
+   "hari": 6,
+   "kum": 0.6138
+  },
+  {
+   "desa": "Sungai Gelam",
+   "petak": [
+    "P142",
+    "P197",
+    "P244",
+    "P107",
+    "P102",
+    "P087"
+   ],
+   "ton": 122.3,
+   "hari": 7,
+   "kum": 0.6824
+  },
+  {
+   "desa": "Batu Kelapa",
+   "petak": [
+    "P069",
+    "P248",
+    "P054",
+    "P159",
+    "P243",
+    "P039"
+   ],
+   "ton": 105.2,
+   "hari": 8,
+   "kum": 0.7413
+  },
+  {
+   "desa": "Sungai Gelam",
+   "petak": [
+    "P245",
+    "P027",
+    "P227",
+    "P147",
+    "P127",
+    "P242"
+   ],
+   "ton": 104.1,
+   "hari": 9,
+   "kum": 0.7997
+  },
+  {
+   "desa": "Rantau Pinang",
+   "petak": [
+    "P113",
+    "P246",
+    "P023",
+    "P249",
+    "P143",
+    "P158"
+   ],
+   "ton": 102.2,
+   "hari": 10,
+   "kum": 0.857
+  },
+  {
+   "desa": "Lubuk Meranti",
+   "petak": [
+    "P215",
+    "P135",
+    "P230",
+    "P165",
+    "P010"
+   ],
+   "ton": 60.2,
+   "hari": 11,
+   "kum": 0.8908
+  },
+  {
+   "desa": "Rantau Pinang",
+   "petak": [
+    "P233",
+    "P253",
+    "P183",
+    "P028",
+    "P188",
+    "P103"
+   ],
+   "ton": 51.6,
+   "hari": 12,
+   "kum": 0.9197
+  },
+  {
+   "desa": "Rantau Pinang",
+   "petak": [
+    "P163",
+    "P058",
+    "P218",
+    "P138",
+    "P223",
+    "P241"
+   ],
+   "ton": 51.2,
+   "hari": 13,
+   "kum": 0.9485
+  },
+  {
+   "desa": "Sungai Gelam",
+   "petak": [
+    "P002",
+    "P077",
+    "P217",
+    "P202"
+   ],
+   "ton": 50.9,
+   "hari": 14,
+   "kum": 0.977
+  },
+  {
+   "desa": "Rantau Pinang",
+   "petak": [
+    "P251",
+    "P198",
+    "P088"
+   ],
+   "ton": 19.7,
+   "hari": 15,
+   "kum": 0.9881
+  },
+  {
+   "desa": "Tanjung Merbau",
+   "petak": [
+    "P166",
+    "P071",
+    "P081"
+   ],
+   "ton": 15.8,
+   "hari": 16,
+   "kum": 0.9969
+  },
+  {
+   "desa": "Batu Kelapa",
+   "petak": [
+    "P154"
+   ],
+   "ton": 5.5,
+   "hari": 17,
+   "kum": 1.0
+  }
+ ],
+ "desa": [
+  {
+   "desa": "Batu Kelapa",
+   "petani": 50,
+   "stdb": 17,
+   "sppl": 12,
+   "surat": 44,
+   "lengkap": 5,
+   "luar_apl": 1,
+   "contoh": 12
+  },
+  {
+   "desa": "Lubuk Meranti",
+   "petani": 48,
+   "stdb": 16,
+   "sppl": 18,
+   "surat": 36,
+   "lengkap": 11,
+   "luar_apl": 10,
+   "contoh": 12
+  },
+  {
+   "desa": "Rantau Pinang",
+   "petani": 53,
+   "stdb": 20,
+   "sppl": 14,
+   "surat": 46,
+   "lengkap": 11,
+   "luar_apl": 5,
+   "contoh": 12
+  },
+  {
+   "desa": "Sungai Gelam",
+   "petani": 52,
+   "stdb": 21,
+   "sppl": 19,
+   "surat": 45,
+   "lengkap": 15,
+   "luar_apl": 3,
+   "contoh": 12
+  },
+  {
+   "desa": "Tanjung Merbau",
+   "petani": 50,
+   "stdb": 23,
+   "sppl": 17,
+   "surat": 43,
+   "lengkap": 13,
+   "luar_apl": 7,
+   "contoh": 12
+  }
+ ],
+ "pengepul": [
+  {
+   "nama": "Pengepul A",
+   "petani": 56,
+   "ton": 1157.7,
+   "lebih": 9.8
+  },
+  {
+   "nama": "Pengepul B",
+   "petani": 26,
+   "ton": 733.1,
+   "lebih": 182.5
+  },
+  {
+   "nama": "Pengepul C",
+   "petani": 33,
+   "ton": 623.2,
+   "lebih": 0.0
+  },
+  {
+   "nama": "Pengepul D",
+   "petani": 31,
+   "ton": 540.8,
+   "lebih": 0.0
+  },
+  {
+   "nama": "Pengepul E",
+   "petani": 29,
+   "ton": 815.8,
+   "lebih": 218.5
+  },
+  {
+   "nama": "Pengepul F",
+   "petani": 33,
+   "ton": 630.6,
+   "lebih": 0.0
+  },
+  {
+   "nama": "Pengepul G",
+   "petani": 22,
+   "ton": 652.4,
+   "lebih": 81.5
+  },
+  {
+   "nama": "Pengepul H",
+   "petani": 23,
+   "ton": 432.1,
+   "lebih": 0.0
+  }
+ ],
+ "hari_80": 10,
+ "lanskap": {
+  "hilang": 16072,
+  "lama": 11202,
+  "buka": 4264
+ }
+}

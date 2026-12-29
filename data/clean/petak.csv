@@ -1,0 +1,254 @@
+id,desa,pengepul,status_data,luas_lapor,luas_peta,kawasan,surat_tanah,stdb,sppl,piksel,px_2019_2020,px_2021,px_lama,px_buka21,px_buka19,hilang_2019_2020,hilang_2021,peremajaan,bukaan_2021,bukaan_2019,umur,alarm,buka21,buka19,karcis,ton,dasar,wajar,lebih,volume,alasan,kurang,putusan
+P001,Tanjung Merbau,Pengepul A,Tumpang tindih,2.07,2.01,APL,SHM,Ada,Ada,22,0,0,0,0,0,0.0,0.0,0.0,0.0,0.0,17.7,0,0,0,28,45.335,34.23,46.21,0,0,Tumpang tindih,,Cek ke lapangan
+P002,Sungai Gelam,Pengepul F,Baik,2.69,2.84,APL,SKT desa,Ada,Ada,32,24,5,0,5,29,2.13,0.44,0.0,0.44,2.58,5.4,1,1,1,29,25.492,25.58,34.53,0,0,Bukaan baru sesudah 2020,,Cek ke lapangan
+P003,Rantau Pinang,Pengepul H,Baik,4.33,4.13,APL,SHM,Ada,Ada,45,0,17,17,0,0,0.0,1.56,1.56,0.0,0.0,13.8,1,0,0,29,36.135,33.92,45.79,0,0,,,Terima
+P004,Batu Kelapa,Pengepul F,Baik,1.07,1.07,APL,SHM,Belum,Ada,11,0,0,0,0,0,0.0,0.0,0.0,0.0,0.0,11.1,0,0,0,26,18.848,17.08,23.06,0,0,,STD-B,"Terima, lengkapi data"
+P005,Lubuk Meranti,Pengepul G,Baik,1.77,1.8,APL,SHM,Ada,Ada,21,0,20,20,0,0,0.0,1.71,1.71,0.0,0.0,2.8,1,0,0,10,0.626,0.87,1.17,0,0,,,Terima
+P006,Tanjung Merbau,Pengepul B,Baik,1.27,1.29,APL,SKT desa,Ada,Ada,13,0,0,0,0,0,0.0,0.0,0.0,0.0,0.0,10.0,0,0,0,29,20.301,21.98,29.67,0,0,,,Terima
+P007,Sungai Gelam,Pengepul A,Baik,1.81,1.7,APL,SHM,Belum,Belum,20,0,20,20,0,0,0.0,1.7,1.7,0.0,0.0,0.0,1,0,0,0,0.0,0.0,0.0,0,0,,STD-B; SPPL,"Terima, lengkapi data"
+P008,Rantau Pinang,Pengepul F,Baik,3.33,3.25,APL,SHM,Ada,Ada,37,1,0,0,0,1,0.09,0.0,0.0,0.0,0.09,11.9,0,0,0,29,40.81,37.76,50.98,0,0,,,Terima
+P009,Batu Kelapa,Pengepul A,Baik,3.17,3.19,APL,SHM,Belum,Belum,34,0,26,26,0,0,0.0,2.44,2.44,0.0,0.0,6.9,1,0,0,28,10.33,8.58,11.58,0,0,,STD-B; SPPL,"Terima, lengkapi data"
+P010,Lubuk Meranti,Pengepul A,Baik,1.55,1.63,Hutan produksi,Tidak ada,Belum,Ada,19,0,19,19,0,0,0.0,1.63,1.63,0.0,0.0,2.0,1,0,0,0,0.0,0.0,0.0,0,0,Di kawasan hutan,STD-B; Bukti hak tanah,Cek ke lapangan
+P011,Tanjung Merbau,Pengepul C,Baik,2.5,2.27,Hutan produksi,SKT desa,Belum,Belum,25,0,0,0,0,0,0.0,0.0,0.0,0.0,0.0,17.0,0,0,0,28,23.753,29.24,39.47,0,0,Di kawasan hutan,STD-B; SPPL,Cek ke lapangan
+P012,Sungai Gelam,Pengepul D,Baik,0.96,1.01,APL,SKT desa,Ada,Ada,12,0,12,12,0,0,0.0,1.01,1.01,0.0,0.0,0.3,1,0,0,0,0.0,0.0,0.0,0,0,,,Terima
+P013,Rantau Pinang,Pengepul G,Baik,4.5,4.34,APL,SKT desa,Belum,Ada,49,0,0,0,0,0,0.0,0.0,0.0,0.0,0.0,10.4,0,0,0,43,89.27,73.61,99.37,0,0,,STD-B,"Terima, lengkapi data"
+P014,Batu Kelapa,Pengepul F,Baik,1.84,1.77,APL,SHM,Belum,Belum,19,0,19,19,0,0,0.0,1.77,1.77,0.0,0.0,1.5,1,0,0,0,0.0,0.0,0.0,0,0,,STD-B; SPPL,"Terima, lengkapi data"
+P015,Lubuk Meranti,Pengepul D,Baik,3.17,3.25,APL,SKT desa,Belum,Belum,38,0,38,38,0,0,0.0,3.25,3.25,0.0,0.0,2.0,1,0,0,0,0.0,0.0,0.0,0,0,,STD-B; SPPL,"Terima, lengkapi data"
+P016,Tanjung Merbau,Pengepul D,Baik,1.07,1.04,APL,SKT desa,Ada,Ada,10,9,0,0,0,9,0.94,0.0,0.0,0.0,0.94,5.0,0,0,1,26,10.052,9.35,12.62,0,0,,,Terima
+P017,Sungai Gelam,Pengepul A,Baik,1.27,1.34,APL,SHM,Ada,Ada,15,0,0,0,0,0,0.0,0.0,0.0,0.0,0.0,13.1,0,0,0,27,24.883,21.74,29.35,0,0,,,Terima
+P018,Rantau Pinang,Pengepul F,Baik,2.95,2.91,APL,SHM,Belum,Belum,30,0,0,0,0,0,0.0,0.0,0.0,0.0,0.0,,0,0,0,0,0.0,0.0,0.0,0,0,,STD-B; SPPL,"Terima, lengkapi data"
+P019,Batu Kelapa,Pengepul E,Titik saja,2.47,2.47,APL,SKT desa,Belum,Belum,26,0,0,0,0,0,0.0,0.0,0.0,0.0,0.0,15.6,0,0,0,42,66.026,42.92,57.94,0,0,,Titik saja; STD-B; SPPL,"Terima, lengkapi data"
+P020,Lubuk Meranti,Pengepul B,Baik,1.59,1.57,APL,SHM,Ada,Ada,18,0,0,0,0,0,0.0,0.0,0.0,0.0,0.0,19.2,0,0,0,46,77.264,25.6,34.56,42.7,1,Kiriman melebihi kemampuan kebun,,Cek ke lapangan
+P021,Tanjung Merbau,Pengepul E,Baik,3.34,3.32,APL,SKT desa,Belum,Belum,37,0,5,1,1,1,0.0,0.45,0.09,0.09,0.09,13.9,1,0,0,28,26.195,29.92,40.39,0,0,,STD-B; SPPL,"Terima, lengkapi data"
+P022,Sungai Gelam,Pengepul E,Titik saja,2.14,2.14,APL,SKT desa,Ada,Ada,23,0,0,0,0,0,0.0,0.0,0.0,0.0,0.0,28.9,0,0,0,32,18.384,19.96,26.95,0,0,,Titik saja,"Terima, lengkapi data"
+P023,Rantau Pinang,Pengepul A,Petak ganda,2.78,2.64,APL,SHM,Ada,Belum,30,0,0,0,0,0,0.0,0.0,0.0,0.0,0.0,13.2,0,0,0,28,16.594,45.55,61.49,0,0,Petak ganda,SPPL,Cek ke lapangan
+P024,Batu Kelapa,Pengepul E,Baik,1.78,1.79,APL,SKT desa,Belum,Belum,19,0,18,0,18,18,0.0,1.69,0.0,1.69,1.69,2.0,1,1,1,16,39.076,0.0,0.0,39.08,1,Bukaan baru sesudah 2020; Kiriman melebihi kemampuan kebun,STD-B; SPPL,Cek ke lapangan
+P025,Lubuk Meranti,Pengepul A,Titik saja,2.48,2.48,APL,SHM,Belum,Belum,27,0,0,0,0,0,0.0,0.0,0.0,0.0,0.0,15.9,0,0,0,27,40.82,42.56,57.46,0,0,,Titik saja; STD-B; SPPL,"Terima, lengkapi data"
+P026,Tanjung Merbau,Pengepul F,Baik,1.19,1.16,APL,SKT desa,Ada,Belum,12,0,2,1,0,0,0.0,0.19,0.1,0.0,0.0,14.3,1,0,0,28,17.491,15.74,21.25,0,0,,SPPL,"Terima, lengkapi data"
+P027,Sungai Gelam,Pengepul A,Petak ganda,1.49,1.58,APL,Tidak ada,Belum,Belum,18,0,0,0,0,0,0.0,0.0,0.0,0.0,0.0,17.0,0,0,0,27,9.124,23.36,31.54,0,0,Petak ganda,STD-B; SPPL; Bukti hak tanah,Cek ke lapangan
+P028,Rantau Pinang,Pengepul C,Baik,1.3,1.29,APL,SHM,Ada,Belum,13,3,10,0,10,13,0.3,1.0,0.0,1.0,1.29,2.7,1,1,1,12,3.293,2.99,4.04,0,0,Bukaan baru sesudah 2020,SPPL,Cek ke lapangan
+P029,Batu Kelapa,Pengepul G,Baik,3.99,3.84,APL,SKT desa,Belum,Belum,42,0,42,42,0,0,0.0,3.84,3.84,0.0,0.0,1.8,1,0,0,0,0.0,0.0,0.0,0,0,,STD-B; SPPL,"Terima, lengkapi data"
+P030,Lubuk Meranti,Pengepul A,Baik,0.98,1.04,APL,Tidak ada,Belum,Belum,12,0,7,7,0,0,0.0,0.61,0.61,0.0,0.0,9.3,1,0,0,20,7.244,6.96,9.4,0,0,,STD-B; SPPL; Bukti hak tanah,"Terima, lengkapi data"
+P031,Tanjung Merbau,Pengepul G,Baik,2.09,1.99,APL,Tidak ada,Belum,Belum,23,0,0,0,0,0,0.0,0.0,0.0,0.0,0.0,17.1,0,0,0,28,37.598,33.81,45.64,0,0,,STD-B; SPPL; Bukti hak tanah,"Terima, lengkapi data"
+P032,Sungai Gelam,Pengepul C,Baik,0.82,0.82,APL,SHM,Ada,Belum,10,0,1,1,0,0,0.0,0.08,0.08,0.0,0.0,15.0,0,0,0,27,10.625,11.17,15.08,0,0,,SPPL,"Terima, lengkapi data"
+P033,Rantau Pinang,Pengepul C,Baik,3.5,3.6,APL,SHM,Belum,Belum,38,0,0,0,0,0,0.0,0.0,0.0,0.0,0.0,12.4,0,0,0,27,44.237,49.08,66.26,0,0,,STD-B; SPPL,"Terima, lengkapi data"
+P034,Batu Kelapa,Pengepul H,Baik,1.16,1.18,APL,SKT desa,Ada,Ada,10,0,7,6,0,0,0.0,0.83,0.71,0.0,0.0,4.1,1,0,0,12,1.446,1.26,1.7,0,0,,,Terima
+P035,Lubuk Meranti,Pengepul H,Titik saja,2.58,2.58,Hutan produksi,SKT desa,Belum,Ada,28,0,0,0,0,0,0.0,0.0,0.0,0.0,0.0,11.2,0,0,0,26,32.619,45.4,61.29,0,0,Di kawasan hutan,Titik saja; STD-B,Cek ke lapangan
+P036,Tanjung Merbau,Pengepul H,Baik,1.14,1.14,APL,SHM,Belum,Belum,13,0,0,0,0,0,0.0,0.0,0.0,0.0,0.0,17.4,0,0,0,29,22.581,17.99,24.29,0,0,,STD-B; SPPL,"Terima, lengkapi data"
+P037,Sungai Gelam,Pengepul A,Koordinat tertukar,2.73,2.7,APL,SKT desa,Belum,Belum,30,0,1,1,0,0,0.0,0.09,0.09,0.0,0.0,15.4,0,0,0,27,43.972,44.71,60.36,0,0,,Koordinat tertukar; STD-B; SPPL,"Terima, lengkapi data"
+P038,Rantau Pinang,Pengepul D,Baik,1.55,1.48,APL,SKT desa,Belum,Belum,16,0,10,10,0,0,0.0,0.92,0.92,0.0,0.0,10.1,1,0,0,12,5.925,5.63,7.6,0,0,,STD-B; SPPL,"Terima, lengkapi data"
+P039,Batu Kelapa,Pengepul D,Baik,1.59,1.67,APL,SKT desa,Ada,Ada,18,0,18,0,18,18,0.0,1.67,0.0,1.67,1.67,3.0,1,1,1,21,7.749,6.69,9.03,0,0,Bukaan baru sesudah 2020,,Cek ke lapangan
+P040,Lubuk Meranti,Pengepul A,Titik saja,2.01,2.01,APL,SKT desa,Belum,Belum,21,0,0,0,0,0,0.0,0.0,0.0,0.0,0.0,12.0,0,0,0,28,26.086,22.36,30.19,0,0,,Titik saja; STD-B; SPPL,"Terima, lengkapi data"
+P041,Tanjung Merbau,Pengepul A,Titik saja,2.16,2.16,APL,SKT desa,Ada,Ada,22,0,0,0,0,0,0.0,0.0,0.0,0.0,0.0,16.9,0,0,0,28,31.123,33.11,44.7,0,0,,Titik saja,"Terima, lengkapi data"
+P042,Sungai Gelam,Pengepul A,Baik,0.92,0.91,APL,SHM,Belum,Ada,11,0,10,10,0,0,0.0,0.83,0.83,0.0,0.0,4.0,1,0,0,12,1.103,1.12,1.51,0,0,,STD-B,"Terima, lengkapi data"
+P043,Rantau Pinang,Pengepul A,Baik,1.64,1.68,APL,SKT desa,Belum,Belum,17,0,15,15,0,0,0.0,1.48,1.48,0.0,0.0,3.4,1,0,0,12,2.517,2.11,2.85,0,0,,STD-B; SPPL,"Terima, lengkapi data"
+P044,Batu Kelapa,Pengepul C,Baik,1.16,1.2,APL,SHM,Ada,Belum,12,0,12,12,0,0,0.0,1.2,1.2,0.0,0.0,2.0,1,0,0,0,0.0,0.0,0.0,0,0,,SPPL,"Terima, lengkapi data"
+P045,Lubuk Meranti,Pengepul C,Titik saja,1.22,1.22,APL,SHM,Ada,Ada,12,0,0,0,0,0,0.0,0.0,0.0,0.0,0.0,13.8,0,0,0,31,26.158,19.76,26.68,0,0,,Titik saja,"Terima, lengkapi data"
+P046,Tanjung Merbau,Pengepul B,Baik,2.83,2.85,APL,SHM,Ada,Belum,28,0,0,0,0,0,0.0,0.0,0.0,0.0,0.0,14.4,0,0,0,25,34.371,39.41,53.2,0,0,,SPPL,"Terima, lengkapi data"
+P047,Sungai Gelam,Pengepul C,Baik,1.57,1.51,APL,SKT desa,Belum,Belum,17,0,0,0,0,0,0.0,0.0,0.0,0.0,0.0,19.5,0,0,0,26,21.964,22.91,30.93,0,0,,STD-B; SPPL,"Terima, lengkapi data"
+P048,Rantau Pinang,Pengepul H,Baik,3.09,2.91,APL,SHM,Belum,Belum,32,27,1,0,1,28,2.45,0.09,0.0,0.09,2.54,4.9,0,0,1,28,25.425,24.51,33.09,0,0,,STD-B; SPPL,"Terima, lengkapi data"
+P049,Batu Kelapa,Pengepul F,Baik,2.02,2.06,APL,SHM,Belum,Belum,23,0,2,0,2,2,0.0,0.18,0.0,0.18,0.18,20.6,1,1,1,29,17.437,18.94,25.57,0,0,Bukaan baru sesudah 2020,STD-B; SPPL,Cek ke lapangan
+P050,Lubuk Meranti,Pengepul A,Baik,0.81,0.82,Hutan produksi,Tidak ada,Belum,Belum,10,7,0,0,0,7,0.58,0.0,0.0,0.0,0.58,5.0,0,0,1,12,5.091,5.76,7.78,0,0,Di kawasan hutan,STD-B; SPPL; Bukti hak tanah,Cek ke lapangan
+P051,Tanjung Merbau,Pengepul C,Baik,1.71,1.73,APL,SKT desa,Belum,Belum,22,0,0,0,0,0,0.0,0.0,0.0,0.0,0.0,18.3,0,0,0,34,28.891,28.88,38.99,0,0,,STD-B; SPPL,"Terima, lengkapi data"
+P052,Sungai Gelam,Pengepul B,Baik,0.85,0.85,APL,SKT desa,Ada,Ada,9,0,9,9,0,0,0.0,0.85,0.85,0.0,0.0,1.0,1,0,0,0,0.0,0.0,0.0,0,0,,,Terima
+P053,Rantau Pinang,Pengepul A,Baik,1.61,1.59,APL,SKT desa,Ada,Belum,17,0,0,0,0,0,0.0,0.0,0.0,0.0,0.0,18.7,0,0,0,29,27.169,25.53,34.47,0,0,,SPPL,"Terima, lengkapi data"
+P054,Batu Kelapa,Pengepul C,Baik,1.7,1.74,APL,Tidak ada,Belum,Belum,20,0,15,0,15,15,0.0,1.3,0.0,1.3,1.3,2.0,1,1,1,0,0.0,0.0,0.0,0,0,Bukaan baru sesudah 2020,STD-B; SPPL; Bukti hak tanah,Cek ke lapangan
+P055,Lubuk Meranti,Pengepul E,Baik,1.64,1.62,APL,SKT desa,Belum,Belum,18,0,0,0,0,0,0.0,0.0,0.0,0.0,0.0,21.2,0,0,0,28,16.039,13.67,18.45,0,0,,STD-B; SPPL,"Terima, lengkapi data"
+P056,Tanjung Merbau,Pengepul D,Baik,4.18,4.19,APL,SKT desa,Belum,Belum,46,0,6,4,0,0,0.0,0.55,0.36,0.0,0.0,16.8,1,0,0,30,52.587,60.47,81.63,0,0,,STD-B; SPPL,"Terima, lengkapi data"
+P057,Sungai Gelam,Pengepul A,Baik,1.98,1.96,APL,SKT desa,Belum,Belum,22,0,22,22,0,0,0.0,1.96,1.96,0.0,0.0,1.6,1,0,0,0,0.0,0.0,0.0,0,0,,STD-B; SPPL,"Terima, lengkapi data"
+P058,Rantau Pinang,Pengepul C,Baik,3.4,3.46,Hutan produksi,Tidak ada,Belum,Belum,42,0,22,0,22,22,0.0,1.81,0.0,1.81,1.81,4.0,1,1,1,4,0.22,0.58,0.78,0,0,Bukaan baru sesudah 2020; Di kawasan hutan,STD-B; SPPL; Bukti hak tanah,Cek ke lapangan
+P059,Batu Kelapa,Pengepul D,Baik,1.06,1.01,APL,Tidak ada,Belum,Ada,10,0,0,0,0,0,0.0,0.0,0.0,0.0,0.0,,0,0,0,0,0.0,0.0,0.0,0,0,,STD-B; Bukti hak tanah,"Terima, lengkapi data"
+P060,Lubuk Meranti,Pengepul H,Baik,2.2,2.08,APL,SKT desa,Belum,Belum,25,0,2,0,2,2,0.0,0.17,0.0,0.17,0.17,11.1,1,1,1,31,27.58,26.19,35.36,0,0,Bukaan baru sesudah 2020,STD-B; SPPL,Cek ke lapangan
+P061,Tanjung Merbau,Pengepul E,Baik,1.77,1.79,Hutan produksi,Tidak ada,Belum,Ada,20,14,1,0,1,15,1.25,0.09,0.0,0.09,1.34,4.9,0,0,1,28,9.666,13.15,17.75,0,0,Di kawasan hutan,STD-B; Bukti hak tanah,Cek ke lapangan
+P062,Sungai Gelam,Pengepul F,Baik,1.99,2.05,APL,SKT desa,Ada,Ada,24,0,0,0,0,0,0.0,0.0,0.0,0.0,0.0,11.6,0,0,0,25,25.085,28.86,38.96,0,0,,,Terima
+P063,Rantau Pinang,Pengepul F,Baik,3.24,3.26,APL,SKT desa,Ada,Belum,38,0,0,0,0,0,0.0,0.0,0.0,0.0,0.0,26.2,0,0,0,27,42.446,40.1,54.14,0,0,,SPPL,"Terima, lengkapi data"
+P064,Batu Kelapa,Pengepul E,Baik,0.79,0.81,APL,SHM,Belum,Belum,9,0,0,0,0,0,0.0,0.0,0.0,0.0,0.0,12.0,0,0,0,44,61.686,14.53,19.62,42.07,1,Kiriman melebihi kemampuan kebun,STD-B; SPPL,Cek ke lapangan
+P065,Lubuk Meranti,Pengepul B,Baik,3.42,3.22,APL,SKT desa,Belum,Belum,34,0,0,0,0,0,0.0,0.0,0.0,0.0,0.0,16.7,0,0,0,26,35.165,51.11,69.0,0,0,,STD-B; SPPL,"Terima, lengkapi data"
+P066,Tanjung Merbau,Pengepul F,Garis batas bersilang,1.85,1.94,APL,SHM,Ada,Ada,20,0,3,1,2,2,0.0,0.29,0.1,0.19,0.19,18.2,1,1,1,31,22.869,24.66,33.29,0,0,Bukaan baru sesudah 2020,Garis batas bersilang,Cek ke lapangan
+P067,Sungai Gelam,Pengepul A,Baik,1.2,1.09,APL,SHM,Belum,Belum,12,12,0,0,0,12,1.09,0.0,0.0,0.0,1.09,5.0,0,0,1,30,12.863,10.91,14.73,0,0,,STD-B; SPPL,"Terima, lengkapi data"
+P068,Rantau Pinang,Pengepul A,Baik,2.61,2.44,APL,SKT desa,Ada,Ada,25,0,0,0,0,0,0.0,0.0,0.0,0.0,0.0,14.0,0,0,0,28,43.517,43.19,58.31,0,0,,,Terima
+P069,Batu Kelapa,Pengepul A,Tumpang tindih,2.23,2.35,APL,SKT desa,Ada,Belum,27,0,0,0,0,0,0.0,0.0,0.0,0.0,0.0,12.8,0,0,0,28,35.913,29.57,39.92,0,0,Tumpang tindih,SPPL,Cek ke lapangan
+P070,Lubuk Meranti,Pengepul A,Baik,0.94,0.95,APL,SHM,Ada,Belum,10,0,0,0,0,0,0.0,0.0,0.0,0.0,0.0,14.9,0,0,0,30,20.972,16.39,22.13,0,0,,SPPL,"Terima, lengkapi data"
+P071,Tanjung Merbau,Pengepul G,Baik,2.04,1.99,Hutan produksi,SKT desa,Belum,Belum,22,0,14,14,0,0,0.0,1.26,1.26,0.0,0.0,9.5,1,0,0,14,6.316,8.98,12.12,0,0,Di kawasan hutan,STD-B; SPPL,Cek ke lapangan
+P072,Sungai Gelam,Pengepul F,Baik,1.82,1.65,APL,SKT desa,Ada,Ada,18,0,0,0,0,0,0.0,0.0,0.0,0.0,0.0,17.2,0,0,0,27,21.682,20.03,27.04,0,0,,,Terima
+P073,Rantau Pinang,Pengepul H,Baik,1.06,1.06,APL,SHM,Belum,Belum,12,0,12,12,0,0,0.0,1.06,1.06,0.0,0.0,0.0,1,0,0,0,0.0,0.0,0.0,0,0,,STD-B; SPPL,"Terima, lengkapi data"
+P074,Batu Kelapa,Pengepul C,Baik,2.74,2.7,APL,SKT desa,Belum,Ada,30,0,0,0,0,0,0.0,0.0,0.0,0.0,0.0,15.2,0,0,0,27,26.273,28.32,38.23,0,0,,STD-B,"Terima, lengkapi data"
+P075,Lubuk Meranti,Pengepul B,Baik,3.09,3.19,APL,SHM,Belum,Belum,36,5,0,0,0,5,0.44,0.0,0.0,0.0,0.44,19.0,0,0,1,31,36.085,38.77,52.34,0,0,,STD-B; SPPL,"Terima, lengkapi data"
+P076,Tanjung Merbau,Pengepul H,Baik,2.16,2.03,Hutan produksi,SKT desa,Belum,Belum,24,13,1,0,1,14,1.1,0.08,0.0,0.08,1.19,4.9,0,0,1,29,11.714,11.35,15.32,0,0,Di kawasan hutan,STD-B; SPPL,Cek ke lapangan
+P077,Sungai Gelam,Pengepul B,Baik,2.53,2.38,Hutan produksi,SKT desa,Belum,Belum,26,0,23,0,23,23,0.0,2.11,0.0,2.11,2.11,3.0,1,1,1,12,5.36,8.7,11.74,0,0,Bukaan baru sesudah 2020; Di kawasan hutan,STD-B; SPPL,Cek ke lapangan
+P078,Rantau Pinang,Pengepul D,Baik,1.31,1.34,APL,SHM,Belum,Belum,15,0,0,0,0,0,0.0,0.0,0.0,0.0,0.0,14.1,0,0,0,27,29.965,22.74,30.7,0,0,,STD-B; SPPL,"Terima, lengkapi data"
+P079,Batu Kelapa,Pengepul D,Baik,2.94,2.89,APL,SHM,Belum,Belum,31,0,30,30,0,0,0.0,2.79,2.79,0.0,0.0,2.9,1,0,0,12,1.151,1.0,1.35,0,0,,STD-B; SPPL,"Terima, lengkapi data"
+P080,Lubuk Meranti,Pengepul E,Baik,1.68,1.79,APL,Tidak ada,Belum,Belum,21,0,0,0,0,0,0.0,0.0,0.0,0.0,0.0,15.1,0,0,0,42,49.452,23.67,31.95,17.5,1,Kiriman melebihi kemampuan kebun,STD-B; SPPL; Bukti hak tanah,Cek ke lapangan
+P081,Tanjung Merbau,Pengepul A,Baik,1.27,1.21,Hutan produksi,SKT desa,Belum,Belum,14,0,10,10,0,0,0.0,0.86,0.86,0.0,0.0,8.8,1,0,0,12,2.113,2.43,3.28,0,0,Di kawasan hutan,STD-B; SPPL,Cek ke lapangan
+P082,Sungai Gelam,Pengepul E,Baik,1.79,1.75,APL,SHM,Belum,Belum,20,0,20,20,0,0,0.0,1.75,1.75,0.0,0.0,1.1,1,0,0,0,0.0,0.0,0.0,0,0,,STD-B; SPPL,"Terima, lengkapi data"
+P083,Rantau Pinang,Pengepul A,Baik,0.8,0.79,APL,SKT desa,Ada,Ada,9,0,0,0,0,0,0.0,0.0,0.0,0.0,0.0,13.0,0,0,0,31,9.914,9.42,12.72,0,0,,,Terima
+P084,Batu Kelapa,Pengepul D,Baik,2.8,2.64,APL,SKT desa,Belum,Ada,31,25,0,0,0,25,2.13,0.0,0.0,0.0,2.13,6.7,0,0,1,31,25.19,28.79,38.87,0,0,,STD-B,"Terima, lengkapi data"
+P085,Lubuk Meranti,Pengepul C,Baik,1.83,1.9,APL,SHM,Ada,Belum,22,0,0,0,0,0,0.0,0.0,0.0,0.0,0.0,17.9,0,0,0,29,28.457,31.99,43.19,0,0,,SPPL,"Terima, lengkapi data"
+P086,Tanjung Merbau,Pengepul B,Baik,0.93,0.92,APL,SHM,Ada,Ada,10,0,8,8,0,0,0.0,0.74,0.74,0.0,0.0,5.6,1,0,0,12,2.394,2.51,3.39,0,0,,,Terima
+P087,Sungai Gelam,Pengepul A,Baik,3.76,3.86,APL,SKT desa,Belum,Belum,40,0,21,0,21,21,0.0,2.03,0.0,2.03,2.03,2.0,1,1,1,0,0.0,0.0,0.0,0,0,Bukaan baru sesudah 2020,STD-B; SPPL,Cek ke lapangan
+P088,Rantau Pinang,Pengepul F,Baik,1.97,2.03,APL,SHM,Ada,Belum,23,0,23,19,3,3,0.0,2.03,1.68,0.26,0.26,1.4,1,1,1,12,5.873,5.39,7.28,0,0,Bukaan baru sesudah 2020,SPPL,Cek ke lapangan
+P089,Batu Kelapa,Pengepul D,Baik,2.1,2.11,APL,SKT desa,Belum,Belum,22,2,0,0,0,2,0.19,0.0,0.0,0.0,0.19,10.8,0,0,1,27,28.427,33.65,45.43,0,0,,STD-B; SPPL,"Terima, lengkapi data"
+P090,Lubuk Meranti,Pengepul D,Baik,1.51,1.55,APL,SKT desa,Belum,Belum,16,0,16,16,0,0,0.0,1.55,1.55,0.0,0.0,1.2,1,0,0,0,0.0,0.0,0.0,0,0,,STD-B; SPPL,"Terima, lengkapi data"
+P091,Tanjung Merbau,Pengepul C,Luas tidak cocok,2.2,1.35,APL,SKT desa,Ada,Belum,16,0,0,0,0,0,0.0,0.0,0.0,0.0,0.0,15.8,0,0,0,28,18.37,18.79,25.37,0,0,,Luas tidak cocok; SPPL,"Terima, lengkapi data"
+P092,Sungai Gelam,Pengepul G,Titik saja,1.72,1.72,APL,SHM,Belum,Belum,21,0,0,0,0,0,0.0,0.0,0.0,0.0,0.0,14.7,0,0,0,27,32.42,30.15,40.7,0,0,,Titik saja; STD-B; SPPL,"Terima, lengkapi data"
+P093,Rantau Pinang,Pengepul D,Baik,1.52,1.61,APL,SHM,Ada,Belum,19,0,0,0,0,0,0.0,0.0,0.0,0.0,0.0,11.9,0,0,0,28,29.498,28.93,39.06,0,0,,SPPL,"Terima, lengkapi data"
+P094,Batu Kelapa,Pengepul F,Baik,3.21,3.19,APL,SHM,Belum,Belum,38,0,34,34,0,0,0.0,2.86,2.86,0.0,0.0,4.1,1,0,0,12,3.083,3.6,4.86,0,0,,STD-B; SPPL,"Terima, lengkapi data"
+P095,Lubuk Meranti,Pengepul E,Garis batas bersilang,2.1,2.18,APL,Tidak ada,Belum,Belum,25,0,0,0,0,0,0.0,0.0,0.0,0.0,0.0,11.2,0,0,0,28,37.124,34.63,46.75,0,0,,Garis batas bersilang; STD-B; SPPL; Bukti hak tanah,"Terima, lengkapi data"
+P096,Tanjung Merbau,Pengepul D,Baik,1.85,1.97,APL,SHM,Belum,Ada,22,0,0,0,0,0,0.0,0.0,0.0,0.0,0.0,11.6,0,0,0,28,29.6,30.19,40.76,0,0,,STD-B,"Terima, lengkapi data"
+P097,Sungai Gelam,Pengepul A,Baik,1.57,1.61,APL,SHM,Belum,Belum,19,0,0,0,0,0,0.0,0.0,0.0,0.0,0.0,17.6,0,0,0,27,32.834,27.21,36.73,0,0,,STD-B; SPPL,"Terima, lengkapi data"
+P098,Rantau Pinang,Pengepul A,Titik saja,2.17,2.17,APL,SKT desa,Belum,Belum,22,0,0,0,0,0,0.0,0.0,0.0,0.0,0.0,11.5,0,0,0,29,38.1,38.39,51.83,0,0,,Titik saja; STD-B; SPPL,"Terima, lengkapi data"
+P099,Batu Kelapa,Pengepul E,Titik saja,1.79,1.79,APL,SHM,Belum,Belum,21,0,0,0,0,0,0.0,0.0,0.0,0.0,0.0,18.6,0,0,0,27,26.146,29.52,39.85,0,0,,Titik saja; STD-B; SPPL,"Terima, lengkapi data"
+P100,Lubuk Meranti,Pengepul C,Baik,2.0,1.96,APL,Tidak ada,Belum,Ada,22,0,0,0,0,0,0.0,0.0,0.0,0.0,0.0,13.5,0,0,0,26,19.961,20.6,27.81,0,0,,STD-B; Bukti hak tanah,"Terima, lengkapi data"
+P101,Tanjung Merbau,Pengepul E,Baik,2.02,2.01,APL,SHM,Ada,Ada,22,4,0,0,0,2,0.37,0.0,0.0,0.0,0.18,14.1,0,0,1,40,45.675,31.27,42.21,0,0,,,Terima
+P102,Sungai Gelam,Pengepul G,Baik,2.14,2.17,APL,SKT desa,Ada,Belum,23,16,5,0,5,18,1.51,0.47,0.0,0.47,1.69,4.5,1,1,1,26,17.68,16.95,22.88,0,0,Bukaan baru sesudah 2020,SPPL,Cek ke lapangan
+P103,Rantau Pinang,Pengepul B,Baik,3.03,2.92,APL,SHM,Belum,Belum,33,0,4,0,4,4,0.0,0.35,0.0,0.35,0.35,,1,1,1,0,0.0,0.0,0.0,0,0,Bukaan baru sesudah 2020,STD-B; SPPL,Cek ke lapangan
+P104,Batu Kelapa,Pengepul A,Baik,1.58,1.55,Hutan produksi,Tidak ada,Belum,Belum,18,0,11,11,0,0,0.0,0.95,0.95,0.0,0.0,7.9,1,0,0,17,6.743,6.7,9.05,0,0,Di kawasan hutan,STD-B; SPPL; Bukti hak tanah,Cek ke lapangan
+P105,Lubuk Meranti,Pengepul C,Baik,1.81,1.7,APL,SKT desa,Belum,Belum,21,0,0,0,0,0,0.0,0.0,0.0,0.0,0.0,19.1,0,0,0,25,29.643,24.96,33.7,0,0,,STD-B; SPPL,"Terima, lengkapi data"
+P106,Tanjung Merbau,Pengepul F,Baik,1.34,1.26,APL,SHM,Ada,Ada,13,0,0,0,0,0,0.0,0.0,0.0,0.0,0.0,12.0,0,0,0,30,21.138,22.68,30.62,0,0,,,Terima
+P107,Sungai Gelam,Pengepul A,Baik,4.86,4.69,APL,SHM,Ada,Belum,51,0,32,30,2,2,0.0,2.95,2.76,0.18,0.18,6.8,1,1,1,28,24.019,26.1,35.24,0,0,Bukaan baru sesudah 2020,SPPL,Cek ke lapangan
+P108,Rantau Pinang,Pengepul G,Baik,3.19,3.06,APL,SKT desa,Ada,Ada,34,0,0,0,0,0,0.0,0.0,0.0,0.0,0.0,13.0,0,0,0,26,62.879,53.84,72.68,0,0,,,Terima
+P109,Batu Kelapa,Pengepul G,Baik,1.82,1.75,APL,SHM,Ada,Belum,21,1,0,0,0,0,0.08,0.0,0.0,0.0,0.0,12.3,0,0,0,38,47.676,30.65,41.38,0,0,,SPPL,"Terima, lengkapi data"
+P110,Lubuk Meranti,Pengepul A,Baik,4.95,4.66,APL,Tidak ada,Ada,Belum,47,0,0,0,0,0,0.0,0.0,0.0,0.0,0.0,19.8,0,0,0,26,85.943,73.17,98.78,0,0,,SPPL; Bukti hak tanah,"Terima, lengkapi data"
+P111,Tanjung Merbau,Pengepul G,Baik,2.03,2.03,APL,SHM,Ada,Ada,21,0,21,21,0,0,0.0,2.03,2.03,0.0,0.0,0.0,1,0,0,0,0.0,0.0,0.0,0,0,,,Terima
+P112,Sungai Gelam,Pengepul B,Titik saja,1.26,1.26,APL,Tidak ada,Belum,Belum,13,0,0,0,0,0,0.0,0.0,0.0,0.0,0.0,19.0,0,0,0,29,18.215,19.08,25.76,0,0,,Titik saja; STD-B; SPPL; Bukti hak tanah,"Terima, lengkapi data"
+P113,Rantau Pinang,Pengepul F,Baik,1.69,1.78,Hutan produksi,SHM,Belum,Belum,19,0,0,0,0,0,0.0,0.0,0.0,0.0,0.0,10.4,0,0,0,27,18.671,19.29,26.04,0,0,Di kawasan hutan,STD-B; SPPL,Cek ke lapangan
+P114,Batu Kelapa,Pengepul G,Baik,1.62,1.66,APL,SKT desa,Ada,Belum,19,0,19,19,0,0,0.0,1.66,1.66,0.0,0.0,2.0,1,0,0,0,0.0,0.0,0.0,0,0,,SPPL,"Terima, lengkapi data"
+P115,Lubuk Meranti,Pengepul E,Titik saja,1.25,1.25,APL,SKT desa,Belum,Ada,12,0,1,0,1,1,0.0,0.1,0.0,0.1,0.1,13.1,0,0,0,27,13.105,15.25,20.59,0,0,,Titik saja; STD-B,"Terima, lengkapi data"
+P116,Tanjung Merbau,Pengepul H,Baik,1.8,1.8,APL,SKT desa,Ada,Ada,21,0,21,21,0,0,0.0,1.8,1.8,0.0,0.0,0.0,1,0,0,0,0.0,0.0,0.0,0,0,,,Terima
+P117,Sungai Gelam,Pengepul F,Garis batas bersilang,2.79,2.73,APL,SKT desa,Ada,Ada,31,0,0,0,0,0,0.0,0.0,0.0,0.0,0.0,13.1,0,0,0,25,26.038,29.38,39.66,0,0,,Garis batas bersilang,"Terima, lengkapi data"
+P118,Rantau Pinang,Pengepul G,Baik,2.76,2.67,APL,SKT desa,Ada,Belum,32,0,32,32,0,0,0.0,2.67,2.67,0.0,0.0,0.0,1,0,0,0,0.0,0.0,0.0,0,0,,SPPL,"Terima, lengkapi data"
+P119,Batu Kelapa,Pengepul D,Baik,0.88,0.82,APL,SHM,Belum,Belum,11,0,0,0,0,0,0.0,0.0,0.0,0.0,0.0,11.3,0,0,0,29,13.109,14.13,19.08,0,0,,STD-B; SPPL,"Terima, lengkapi data"
+P120,Lubuk Meranti,Pengepul E,Baik,1.12,1.03,APL,SKT desa,Ada,Ada,12,9,0,0,0,9,0.78,0.0,0.0,0.0,0.78,5.0,0,0,1,23,7.971,7.75,10.46,0,0,,,Terima
+P121,Tanjung Merbau,Pengepul A,Baik,1.17,1.2,APL,SKT desa,Ada,Belum,13,0,0,0,0,0,0.0,0.0,0.0,0.0,0.0,20.2,0,0,0,26,20.843,18.5,24.98,0,0,,SPPL,"Terima, lengkapi data"
+P122,Sungai Gelam,Pengepul F,Baik,1.6,1.56,APL,SHM,Belum,Belum,16,0,2,1,1,1,0.0,0.19,0.1,0.1,0.1,13.6,1,0,0,30,21.719,21.68,29.27,0,0,,STD-B; SPPL,"Terima, lengkapi data"
+P123,Rantau Pinang,Pengepul B,Titik saja,2.93,2.93,APL,SKT desa,Ada,Ada,33,0,0,0,0,0,0.0,0.0,0.0,0.0,0.0,26.3,0,0,0,28,27.886,32.65,44.08,0,0,,Titik saja,"Terima, lengkapi data"
+P124,Batu Kelapa,Pengepul A,Baik,2.96,2.99,APL,SHM,Belum,Belum,36,0,25,25,0,0,0.0,2.07,2.07,0.0,0.0,10.4,1,0,0,28,9.345,9.45,12.76,0,0,,STD-B; SPPL,"Terima, lengkapi data"
+P125,Lubuk Meranti,Pengepul G,Baik,2.35,2.42,APL,SKT desa,Ada,Ada,25,0,0,0,0,0,0.0,0.0,0.0,0.0,0.0,16.6,0,0,0,30,40.612,41.12,55.51,0,0,,,Terima
+P126,Tanjung Merbau,Pengepul B,Baik,2.09,2.21,APL,Tidak ada,Belum,Belum,24,0,0,0,0,0,0.0,0.0,0.0,0.0,0.0,17.9,0,0,0,41,46.408,31.86,43.01,0,0,,STD-B; SPPL; Bukti hak tanah,"Terima, lengkapi data"
+P127,Sungai Gelam,Pengepul D,Petak ganda,2.1,2.11,APL,SHM,Ada,Ada,24,0,0,0,0,0,0.0,0.0,0.0,0.0,0.0,17.8,0,0,0,27,13.331,24.93,33.66,0,0,Petak ganda,,Cek ke lapangan
+P128,Rantau Pinang,Pengepul B,Titik saja,2.58,2.58,APL,SHM,Belum,Belum,27,1,0,0,0,1,0.1,0.0,0.0,0.0,0.1,12.0,0,0,0,28,38.209,42.37,57.2,0,0,,Titik saja; STD-B; SPPL,"Terima, lengkapi data"
+P129,Batu Kelapa,Pengepul H,Baik,3.51,3.43,APL,SHM,Belum,Belum,37,0,0,0,0,0,0.0,0.0,0.0,0.0,0.0,12.5,0,0,0,29,61.114,60.28,81.38,0,0,,STD-B; SPPL,"Terima, lengkapi data"
+P130,Lubuk Meranti,Pengepul G,Baik,1.11,1.05,Hutan produksi,SKT desa,Belum,Belum,12,0,11,0,11,11,0.0,0.96,0.0,0.96,0.96,4.0,1,1,1,37,35.842,6.72,9.07,26.77,1,Bukaan baru sesudah 2020; Kiriman melebihi kemampuan kebun; Di kawasan hutan,STD-B; SPPL,Cek ke lapangan
+P131,Tanjung Merbau,Pengepul C,Baik,1.61,1.73,Hutan produksi,SKT desa,Belum,Belum,21,11,3,0,3,14,0.91,0.25,0.0,0.25,1.16,5.2,1,1,1,27,14.497,14.86,20.06,0,0,Bukaan baru sesudah 2020; Di kawasan hutan,STD-B; SPPL,Cek ke lapangan
+P132,Sungai Gelam,Pengepul D,Baik,1.51,1.43,APL,SKT desa,Ada,Ada,16,0,0,0,0,0,0.0,0.0,0.0,0.0,0.0,24.1,0,0,0,27,9.27,11.46,15.47,0,0,,,Terima
+P133,Rantau Pinang,Pengepul F,Baik,2.77,2.76,APL,SKT desa,Belum,Belum,33,0,0,0,0,0,0.0,0.0,0.0,0.0,0.0,10.2,0,0,0,28,37.944,47.05,63.52,0,0,,STD-B; SPPL,"Terima, lengkapi data"
+P134,Batu Kelapa,Pengepul F,Baik,3.0,2.91,APL,Tidak ada,Belum,Belum,33,0,18,18,0,0,0.0,1.59,1.59,0.0,0.0,14.3,1,0,0,32,14.717,13.91,18.78,0,0,,STD-B; SPPL; Bukti hak tanah,"Terima, lengkapi data"
+P135,Lubuk Meranti,Pengepul B,Baik,2.42,2.39,APL,SKT desa,Belum,Belum,25,0,22,22,0,0,0.0,2.11,2.11,0.0,0.0,4.4,1,0,0,24,11.385,3.08,4.16,7.23,1,Kiriman melebihi kemampuan kebun,STD-B; SPPL,Cek ke lapangan
+P136,Tanjung Merbau,Pengepul D,Baik,1.04,1.1,APL,SHM,Ada,Belum,11,0,10,10,0,0,0.0,1.0,1.0,0.0,0.0,2.6,1,0,0,12,1.271,1.64,2.21,0,0,,SPPL,"Terima, lengkapi data"
+P137,Sungai Gelam,Pengepul C,Tumpang tindih,1.32,1.34,APL,Tidak ada,Belum,Belum,15,0,0,0,0,0,0.0,0.0,0.0,0.0,0.0,17.3,0,0,0,26,15.746,22.8,30.78,0,0,Tumpang tindih,STD-B; SPPL; Bukti hak tanah,Cek ke lapangan
+P138,Rantau Pinang,Pengepul G,Baik,2.06,2.21,Hutan produksi,Tidak ada,Belum,Ada,26,0,25,0,25,25,0.0,2.13,0.0,2.13,2.13,2.0,1,1,1,0,0.0,0.0,0.0,0,0,Bukaan baru sesudah 2020; Di kawasan hutan,STD-B; Bukti hak tanah,Cek ke lapangan
+P139,Batu Kelapa,Pengepul C,Garis batas bersilang,2.38,2.32,APL,SHM,Belum,Belum,26,0,0,0,0,0,0.0,0.0,0.0,0.0,0.0,12.0,0,0,0,28,39.4,41.82,56.46,0,0,,Garis batas bersilang; STD-B; SPPL,"Terima, lengkapi data"
+P140,Lubuk Meranti,Pengepul D,Luas tidak cocok,2.42,1.52,Hutan produksi,Tidak ada,Belum,Belum,17,0,0,0,0,0,0.0,0.0,0.0,0.0,0.0,10.4,0,0,0,29,21.817,18.42,24.87,0,0,Di kawasan hutan,Luas tidak cocok; STD-B; SPPL; Bukti hak tanah,Cek ke lapangan
+P141,Tanjung Merbau,Pengepul E,Baik,2.9,2.83,APL,SHM,Belum,Belum,31,0,30,0,30,30,0.0,2.74,0.0,2.74,2.74,3.1,1,1,1,53,68.305,10.24,13.82,54.48,1,Bukaan baru sesudah 2020; Kiriman melebihi kemampuan kebun,STD-B; SPPL,Cek ke lapangan
+P142,Sungai Gelam,Pengepul B,Baik,1.72,1.61,APL,SHM,Belum,Ada,18,0,18,0,18,18,0.0,1.61,0.0,1.61,1.61,,1,1,1,19,39.477,0.0,0.0,39.48,1,Bukaan baru sesudah 2020; Kiriman melebihi kemampuan kebun,STD-B,Cek ke lapangan
+P143,Rantau Pinang,Pengepul F,Tumpang tindih,1.29,1.24,APL,SKT desa,Belum,Belum,15,0,0,0,0,0,0.0,0.0,0.0,0.0,0.0,11.0,0,0,0,27,15.06,12.98,17.52,0,0,Tumpang tindih,STD-B; SPPL,Cek ke lapangan
+P144,Batu Kelapa,Pengepul B,Baik,5.16,4.89,APL,SKT desa,Ada,Belum,51,0,4,1,3,3,0.0,0.38,0.1,0.29,0.29,10.0,1,1,1,29,79.711,73.65,99.43,0,0,Bukaan baru sesudah 2020,SPPL,Cek ke lapangan
+P145,Lubuk Meranti,Pengepul B,Baik,1.3,1.33,APL,SHM,Ada,Ada,15,14,1,0,1,15,1.24,0.09,0.0,0.09,1.33,4.9,0,0,1,45,47.257,13.06,17.63,29.63,1,Kiriman melebihi kemampuan kebun,,Cek ke lapangan
+P146,Tanjung Merbau,Pengepul F,Titik saja,2.07,2.07,APL,SKT desa,Ada,Belum,21,0,0,0,0,0,0.0,0.0,0.0,0.0,0.0,16.1,0,0,0,27,27.521,30.55,41.24,0,0,,Titik saja; SPPL,"Terima, lengkapi data"
+P147,Sungai Gelam,Pengepul H,Baik,2.21,2.14,Hutan produksi,Tidak ada,Belum,Belum,23,0,23,0,23,23,0.0,2.14,0.0,2.14,2.14,2.0,1,1,1,0,0.0,0.0,0.0,0,0,Bukaan baru sesudah 2020; Di kawasan hutan,STD-B; SPPL; Bukti hak tanah,Cek ke lapangan
+P148,Rantau Pinang,Pengepul H,Baik,1.39,1.35,APL,Tidak ada,Belum,Belum,16,0,0,0,0,0,0.0,0.0,0.0,0.0,0.0,9.9,0,0,0,26,23.06,22.94,30.97,0,0,,STD-B; SPPL; Bukti hak tanah,"Terima, lengkapi data"
+P149,Batu Kelapa,Pengepul F,Baik,1.52,1.5,APL,SHM,Ada,Belum,16,6,0,0,0,2,0.56,0.0,0.0,0.0,0.19,9.9,0,0,1,31,20.139,22.47,30.33,0,0,,SPPL,"Terima, lengkapi data"
+P150,Lubuk Meranti,Pengepul E,Baik,2.13,2.17,APL,SHM,Ada,Ada,25,0,0,0,0,0,0.0,0.0,0.0,0.0,0.0,17.5,0,0,0,27,26.952,25.74,34.75,0,0,,,Terima
+P151,Tanjung Merbau,Pengepul G,Titik saja,3.01,3.01,APL,SKT desa,Ada,Ada,35,0,0,0,0,0,0.0,0.0,0.0,0.0,0.0,12.2,0,0,0,29,49.703,47.52,64.15,0,0,,Titik saja,"Terima, lengkapi data"
+P152,Sungai Gelam,Pengepul A,Baik,2.68,2.77,APL,SKT desa,Ada,Ada,32,1,0,0,0,1,0.09,0.0,0.0,0.0,0.09,16.5,0,0,0,26,40.869,46.07,62.19,0,0,,,Terima
+P153,Rantau Pinang,Pengepul C,Baik,2.88,2.89,APL,SKT desa,Ada,Ada,33,9,0,0,0,7,0.79,0.0,0.0,0.0,0.61,10.7,0,0,1,27,54.674,47.65,64.33,0,0,,,Terima
+P154,Batu Kelapa,Pengepul F,Baik,2.84,2.73,APL,SKT desa,Ada,Ada,31,0,18,0,18,18,0.0,1.58,0.0,1.58,1.58,3.0,1,1,1,12,5.475,5.99,8.09,0,0,Bukaan baru sesudah 2020,,Cek ke lapangan
+P155,Lubuk Meranti,Pengepul F,Baik,1.79,1.95,APL,SHM,Belum,Belum,21,0,0,0,0,0,0.0,0.0,0.0,0.0,0.0,20.2,0,0,0,27,35.265,30.58,41.28,0,0,,STD-B; SPPL,"Terima, lengkapi data"
+P156,Tanjung Merbau,Pengepul H,Baik,2.62,2.5,APL,Tidak ada,Belum,Belum,28,21,1,0,1,21,1.88,0.09,0.0,0.09,1.88,5.8,0,0,1,29,20.783,22.78,30.75,0,0,,STD-B; SPPL; Bukti hak tanah,"Terima, lengkapi data"
+P157,Sungai Gelam,Pengepul C,Luas tidak cocok,4.3,2.06,APL,SHM,Belum,Belum,22,0,3,0,3,3,0.0,0.28,0.0,0.28,0.28,25.9,1,1,1,27,20.06,18.04,24.35,0,0,Bukaan baru sesudah 2020,Luas tidak cocok; STD-B; SPPL,Cek ke lapangan
+P158,Rantau Pinang,Pengepul A,Tumpang tindih,2.28,2.32,APL,SKT desa,Belum,Belum,26,0,0,0,0,0,0.0,0.0,0.0,0.0,0.0,11.6,0,0,0,30,18.035,22.02,29.73,0,0,Tumpang tindih,STD-B; SPPL,Cek ke lapangan
+P159,Batu Kelapa,Pengepul B,Petak ganda,2.02,1.99,APL,SKT desa,Ada,Belum,22,0,2,0,2,2,0.0,0.18,0.0,0.18,0.18,16.1,1,1,1,27,13.104,27.45,37.06,0,0,Bukaan baru sesudah 2020; Petak ganda,SPPL,Cek ke lapangan
+P160,Lubuk Meranti,Pengepul E,Baik,2.04,2.09,APL,SHM,Belum,Belum,25,0,0,0,0,0,0.0,0.0,0.0,0.0,0.0,12.3,0,0,0,31,30.421,35.75,48.26,0,0,,STD-B; SPPL,"Terima, lengkapi data"
+P161,Tanjung Merbau,Pengepul A,Baik,0.91,0.93,APL,SHM,Belum,Belum,9,0,9,9,0,0,0.0,0.93,0.93,0.0,0.0,0.0,1,0,0,0,0.0,0.0,0.0,0,0,,STD-B; SPPL,"Terima, lengkapi data"
+P162,Sungai Gelam,Pengepul A,Luas tidak cocok,3.32,1.86,APL,SHM,Belum,Belum,20,0,0,0,0,0,0.0,0.0,0.0,0.0,0.0,19.5,0,0,0,27,20.281,19.59,26.45,0,0,,Luas tidak cocok; STD-B; SPPL,"Terima, lengkapi data"
+P163,Rantau Pinang,Pengepul C,Baik,1.21,1.25,Hutan produksi,Tidak ada,Belum,Belum,14,0,0,0,0,0,0.0,0.0,0.0,0.0,0.0,12.7,0,0,0,27,20.197,22.35,30.17,0,0,Di kawasan hutan,STD-B; SPPL; Bukti hak tanah,Cek ke lapangan
+P164,Batu Kelapa,Pengepul A,Titik saja,1.68,1.68,APL,SKT desa,Belum,Belum,21,0,0,0,0,0,0.0,0.0,0.0,0.0,0.0,13.9,0,0,0,28,23.392,28.43,38.38,0,0,,Titik saja; STD-B; SPPL,"Terima, lengkapi data"
+P165,Lubuk Meranti,Pengepul A,Baik,3.16,3.55,Hutan produksi,Tidak ada,Belum,Belum,40,0,28,0,27,27,0.0,2.48,0.0,2.39,2.39,2.0,1,1,1,0,0.0,0.0,0.0,0,0,Bukaan baru sesudah 2020; Di kawasan hutan,STD-B; SPPL; Bukti hak tanah,Cek ke lapangan
+P166,Tanjung Merbau,Pengepul B,Baik,5.1,4.92,Hutan produksi,Tidak ada,Belum,Belum,54,0,3,1,2,2,0.0,0.27,0.09,0.18,0.18,19.6,1,1,1,23,7.401,9.6,12.96,0,0,Bukaan baru sesudah 2020; Di kawasan hutan,STD-B; SPPL; Bukti hak tanah,Cek ke lapangan
+P167,Sungai Gelam,Pengepul A,Baik,1.19,1.18,APL,SHM,Ada,Ada,13,0,0,0,0,0,0.0,0.0,0.0,0.0,0.0,14.6,0,0,0,27,16.689,17.49,23.61,0,0,,,Terima
+P168,Rantau Pinang,Pengepul H,Baik,2.14,2.16,APL,SKT desa,Ada,Ada,25,0,0,0,0,0,0.0,0.0,0.0,0.0,0.0,24.1,0,0,0,26,15.837,16.36,22.09,0,0,,,Terima
+P169,Batu Kelapa,Pengepul E,Baik,1.1,1.14,APL,SHM,Ada,Ada,12,0,0,0,0,0,0.0,0.0,0.0,0.0,0.0,10.0,0,0,0,40,51.904,16.11,21.75,30.16,1,Kiriman melebihi kemampuan kebun,,Cek ke lapangan
+P170,Lubuk Meranti,Pengepul A,Baik,1.35,1.37,APL,SHM,Belum,Belum,14,0,0,0,0,0,0.0,0.0,0.0,0.0,0.0,18.5,0,0,0,28,18.69,22.72,30.67,0,0,,STD-B; SPPL,"Terima, lengkapi data"
+P171,Tanjung Merbau,Pengepul C,Baik,1.15,1.15,APL,SKT desa,Belum,Belum,13,0,0,0,0,0,0.0,0.0,0.0,0.0,0.0,12.2,0,0,0,27,18.158,17.44,23.54,0,0,,STD-B; SPPL,"Terima, lengkapi data"
+P172,Sungai Gelam,Pengepul H,Baik,1.49,1.51,APL,SHM,Belum,Belum,17,0,14,0,14,14,0.0,1.24,0.0,1.24,1.24,2.1,1,1,1,12,0.816,0.71,0.96,0,0,Bukaan baru sesudah 2020,STD-B; SPPL,Cek ke lapangan
+P173,Rantau Pinang,Pengepul A,Baik,4.0,3.86,APL,SKT desa,Belum,Belum,44,0,44,44,0,0,0.0,3.86,3.86,0.0,0.0,0.0,1,0,0,0,0.0,0.0,0.0,0,0,,STD-B; SPPL,"Terima, lengkapi data"
+P174,Batu Kelapa,Pengepul E,Baik,1.82,1.8,APL,SHM,Belum,Belum,21,0,0,0,0,0,0.0,0.0,0.0,0.0,0.0,12.0,0,0,0,30,30.387,32.32,43.63,0,0,,STD-B; SPPL,"Terima, lengkapi data"
+P175,Lubuk Meranti,Pengepul E,Baik,2.0,1.88,APL,Tidak ada,Belum,Ada,21,0,0,0,0,0,0.0,0.0,0.0,0.0,0.0,27.0,0,0,0,25,8.484,8.13,10.98,0,0,,STD-B; Bukti hak tanah,"Terima, lengkapi data"
+P176,Tanjung Merbau,Pengepul D,Baik,3.23,3.32,APL,SKT desa,Ada,Belum,37,24,2,0,2,25,2.16,0.18,0.0,0.18,2.25,6.1,1,1,1,27,28.895,27.97,37.76,0,0,Bukaan baru sesudah 2020,SPPL,Cek ke lapangan
+P177,Sungai Gelam,Pengepul G,Garis batas bersilang,3.14,3.21,APL,Tidak ada,Ada,Belum,36,0,0,0,0,0,0.0,0.0,0.0,0.0,0.0,16.0,0,0,0,41,72.826,50.51,68.19,0,0,,Garis batas bersilang; SPPL; Bukti hak tanah,"Terima, lengkapi data"
+P178,Rantau Pinang,Pengepul H,Baik,4.45,4.43,APL,SKT desa,Belum,Belum,50,0,0,0,0,0,0.0,0.0,0.0,0.0,0.0,15.0,0,0,0,27,48.794,46.91,63.33,0,0,,STD-B; SPPL,"Terima, lengkapi data"
+P179,Batu Kelapa,Pengepul B,Baik,1.93,1.92,APL,SHM,Belum,Belum,20,0,0,0,0,0,0.0,0.0,0.0,0.0,0.0,12.4,0,0,0,30,39.047,34.41,46.45,0,0,,STD-B; SPPL,"Terima, lengkapi data"
+P180,Lubuk Meranti,Pengepul G,Baik,1.04,1.05,Hutan produksi,SKT desa,Belum,Ada,12,0,0,0,0,0,0.0,0.0,0.0,0.0,0.0,11.3,0,0,0,39,32.781,18.33,24.75,8.04,1,Kiriman melebihi kemampuan kebun; Di kawasan hutan,STD-B,Cek ke lapangan
+P181,Tanjung Merbau,Pengepul E,Baik,3.43,3.49,APL,SHM,Belum,Belum,39,0,38,38,0,0,0.0,3.4,3.4,0.0,0.0,1.7,1,0,0,12,0.854,0.91,1.23,0,0,,STD-B; SPPL,"Terima, lengkapi data"
+P182,Sungai Gelam,Pengepul B,Baik,2.48,2.42,APL,SKT desa,Ada,Belum,27,0,18,0,18,18,0.0,1.62,0.0,1.62,1.62,3.0,1,1,1,33,53.973,1.97,2.66,51.31,1,Bukaan baru sesudah 2020; Kiriman melebihi kemampuan kebun,SPPL,Cek ke lapangan
+P183,Rantau Pinang,Pengepul D,Baik,1.81,1.82,APL,SKT desa,Belum,Belum,22,0,4,0,4,4,0.0,0.33,0.0,0.33,0.33,,1,1,1,0,0.0,0.0,0.0,0,0,Bukaan baru sesudah 2020,STD-B; SPPL,Cek ke lapangan
+P184,Batu Kelapa,Pengepul H,Baik,0.92,0.85,APL,SHM,Belum,Belum,8,0,8,8,0,0,0.0,0.85,0.85,0.0,0.0,2.0,1,0,0,0,0.0,0.0,0.0,0,0,,STD-B; SPPL,"Terima, lengkapi data"
+P185,Lubuk Meranti,Pengepul C,Baik,2.45,2.5,APL,SKT desa,Ada,Belum,29,0,29,29,0,0,0.0,2.5,2.5,0.0,0.0,1.0,1,0,0,0,0.0,0.0,0.0,0,0,,SPPL,"Terima, lengkapi data"
+P186,Tanjung Merbau,Pengepul F,Baik,1.58,1.66,APL,SHM,Belum,Belum,19,0,19,19,0,0,0.0,1.66,1.66,0.0,0.0,1.0,1,0,0,0,0.0,0.0,0.0,0,0,,STD-B; SPPL,"Terima, lengkapi data"
+P187,Sungai Gelam,Pengepul A,Baik,1.17,1.16,APL,SKT desa,Belum,Ada,12,0,5,5,0,0,0.0,0.48,0.48,0.0,0.0,8.0,1,0,0,27,13.14,12.02,16.23,0,0,,STD-B,"Terima, lengkapi data"
+P188,Rantau Pinang,Pengepul G,Baik,2.83,2.73,Hutan produksi,Tidak ada,Belum,Belum,29,0,0,0,0,0,0.0,0.0,0.0,0.0,0.0,,0,0,0,0,0.0,0.0,0.0,0,0,Di kawasan hutan,STD-B; SPPL; Bukti hak tanah,Cek ke lapangan
+P189,Batu Kelapa,Pengepul E,Baik,1.87,1.71,APL,Tidak ada,Belum,Belum,19,0,19,19,0,0,0.0,1.71,1.71,0.0,0.0,1.9,1,0,0,0,0.0,0.0,0.0,0,0,,STD-B; SPPL; Bukti hak tanah,"Terima, lengkapi data"
+P190,Lubuk Meranti,Pengepul F,Baik,3.33,3.31,APL,SHM,Ada,Ada,35,0,0,0,0,0,0.0,0.0,0.0,0.0,0.0,18.0,0,0,0,26,54.597,56.07,75.69,0,0,,,Terima
+P191,Tanjung Merbau,Pengepul G,Baik,3.17,2.88,APL,SKT desa,Belum,Belum,33,0,14,0,14,14,0.0,1.22,0.0,1.22,1.22,4.2,1,1,1,53,58.494,8.71,11.76,46.74,1,Bukaan baru sesudah 2020; Kiriman melebihi kemampuan kebun,STD-B; SPPL,Cek ke lapangan
+P192,Sungai Gelam,Pengepul A,Baik,2.14,2.17,APL,SHM,Belum,Belum,25,0,0,0,0,0,0.0,0.0,0.0,0.0,0.0,15.1,0,0,0,26,33.207,27.88,37.64,0,0,,STD-B; SPPL,"Terima, lengkapi data"
+P193,Rantau Pinang,Pengepul C,Baik,0.9,0.92,APL,SHM,Ada,Ada,9,0,8,7,1,1,0.0,0.82,0.72,0.1,0.1,2.0,1,0,0,0,0.0,0.0,0.0,0,0,,,Terima
+P194,Batu Kelapa,Pengepul C,Baik,1.8,1.79,APL,SKT desa,Ada,Belum,21,0,0,0,0,0,0.0,0.0,0.0,0.0,0.0,12.0,0,0,0,27,33.885,32.22,43.5,0,0,,SPPL,"Terima, lengkapi data"
+P195,Lubuk Meranti,Pengepul G,Baik,2.76,2.88,APL,SKT desa,Ada,Ada,29,0,19,0,19,19,0.0,1.89,0.0,1.89,1.89,5.4,1,1,1,27,18.706,16.49,22.26,0,0,Bukaan baru sesudah 2020,,Cek ke lapangan
+P196,Tanjung Merbau,Pengepul H,Baik,2.74,2.77,APL,SKT desa,Ada,Ada,29,0,0,0,0,0,0.0,0.0,0.0,0.0,0.0,,0,0,0,0,0.0,0.0,0.0,0,0,,,Terima
+P197,Sungai Gelam,Pengepul A,Petak ganda,3.61,3.67,APL,SKT desa,Belum,Belum,38,2,7,2,5,5,0.19,0.68,0.19,0.48,0.48,12.9,1,1,1,28,19.993,45.58,61.53,0,0,Bukaan baru sesudah 2020; Petak ganda,STD-B; SPPL,Cek ke lapangan
+P198,Rantau Pinang,Pengepul A,Baik,1.13,1.17,APL,Tidak ada,Belum,Ada,12,0,12,0,12,12,0.0,1.17,0.0,1.17,1.17,,1,1,1,0,0.0,0.0,0.0,0,0,Bukaan baru sesudah 2020,STD-B; Bukti hak tanah,Cek ke lapangan
+P199,Batu Kelapa,Pengepul E,Baik,1.79,1.65,APL,SKT desa,Belum,Belum,19,0,14,14,0,0,0.0,1.21,1.21,0.0,0.0,9.3,1,0,0,12,3.729,4.45,6.01,0,0,,STD-B; SPPL,"Terima, lengkapi data"
+P200,Lubuk Meranti,Pengepul F,Koordinat tertukar,1.43,1.53,APL,SKT desa,Belum,Belum,16,0,0,0,0,0,0.0,0.0,0.0,0.0,0.0,18.6,0,0,0,27,31.903,25.04,33.8,0,0,,Koordinat tertukar; STD-B; SPPL,"Terima, lengkapi data"
+P201,Tanjung Merbau,Pengepul A,Baik,1.82,1.73,APL,SKT desa,Ada,Belum,21,0,1,0,1,1,0.0,0.08,0.0,0.08,0.08,15.7,0,0,0,27,23.121,22.61,30.52,0,0,,SPPL,"Terima, lengkapi data"
+P202,Sungai Gelam,Pengepul C,Baik,1.2,1.21,APL,SHM,Belum,Belum,14,0,2,0,2,2,0.0,0.17,0.0,0.17,0.17,10.5,1,1,1,28,11.255,17.52,23.65,0,0,Bukaan baru sesudah 2020,STD-B; SPPL,Cek ke lapangan
+P203,Rantau Pinang,Pengepul D,Koordinat tertukar,1.53,1.53,APL,SHM,Ada,Ada,16,0,0,0,0,0,0.0,0.0,0.0,0.0,0.0,9.1,0,0,0,26,22.133,25.26,34.1,0,0,,Koordinat tertukar,"Terima, lengkapi data"
+P204,Batu Kelapa,Pengepul A,Baik,3.13,3.28,APL,SKT desa,Ada,Ada,38,0,0,0,0,0,0.0,0.0,0.0,0.0,0.0,12.1,0,0,0,29,43.28,49.69,67.08,0,0,,,Terima
+P205,Lubuk Meranti,Pengepul C,Baik,1.0,0.98,Hutan produksi,Tidak ada,Belum,Belum,11,2,7,0,7,9,0.18,0.62,0.0,0.62,0.8,4.2,1,1,1,20,7.031,6.12,8.26,0,0,Bukaan baru sesudah 2020; Di kawasan hutan,STD-B; SPPL; Bukti hak tanah,Cek ke lapangan
+P206,Tanjung Merbau,Pengepul B,Baik,1.55,1.56,APL,SHM,Belum,Belum,17,0,0,0,0,0,0.0,0.0,0.0,0.0,0.0,12.7,0,0,0,28,23.673,25.29,34.14,0,0,,STD-B; SPPL,"Terima, lengkapi data"
+P207,Sungai Gelam,Pengepul C,Baik,4.2,4.14,APL,SKT desa,Belum,Belum,46,0,0,0,0,0,0.0,0.0,0.0,0.0,0.0,18.2,0,0,0,27,51.904,53.95,72.83,0,0,,STD-B; SPPL,"Terima, lengkapi data"
+P208,Rantau Pinang,Pengepul D,Baik,3.81,3.81,APL,SKT desa,Ada,Belum,42,0,0,0,0,0,0.0,0.0,0.0,0.0,0.0,14.4,0,0,0,26,62.728,57.06,77.03,0,0,,SPPL,"Terima, lengkapi data"
+P209,Batu Kelapa,Pengepul A,Baik,2.82,2.93,APL,SKT desa,Belum,Belum,32,0,0,0,0,0,0.0,0.0,0.0,0.0,0.0,13.0,0,0,0,28,51.538,47.34,63.91,0,0,,STD-B; SPPL,"Terima, lengkapi data"
+P210,Lubuk Meranti,Pengepul B,Baik,2.46,2.5,Hutan produksi,Tidak ada,Belum,Ada,27,0,17,1,16,16,0.0,1.58,0.09,1.48,1.48,4.2,1,1,1,12,5.683,4.78,6.45,0,0,Bukaan baru sesudah 2020; Di kawasan hutan,STD-B; Bukti hak tanah,Cek ke lapangan
+P211,Tanjung Merbau,Pengepul C,Tumpang tindih,1.0,0.99,APL,SKT desa,Belum,Ada,11,0,0,0,0,0,0.0,0.0,0.0,0.0,0.0,16.1,0,0,0,26,13.177,15.58,21.03,0,0,Tumpang tindih,STD-B,Cek ke lapangan
+P212,Sungai Gelam,Pengepul D,Baik,1.95,1.89,APL,SKT desa,Belum,Belum,23,0,8,3,5,5,0.0,0.66,0.25,0.41,0.41,12.1,1,1,1,29,26.288,20.38,27.51,0,0,Bukaan baru sesudah 2020,STD-B; SPPL,Cek ke lapangan
+P213,Rantau Pinang,Pengepul B,Titik saja,0.77,0.77,APL,SHM,Belum,Belum,9,0,0,0,0,0,0.0,0.0,0.0,0.0,0.0,10.1,0,0,0,28,11.008,11.66,15.74,0,0,,Titik saja; STD-B; SPPL,"Terima, lengkapi data"
+P214,Batu Kelapa,Pengepul A,Baik,1.33,1.36,APL,SHM,Ada,Belum,16,0,13,13,0,0,0.0,1.11,1.11,0.0,0.0,5.7,1,0,0,12,2.998,2.73,3.69,0,0,,SPPL,"Terima, lengkapi data"
+P215,Lubuk Meranti,Pengepul B,Titik saja,1.27,1.27,APL,SKT desa,Belum,Belum,13,0,0,0,0,0,0.0,0.0,0.0,0.0,0.0,21.9,0,0,0,41,37.452,18.71,25.26,12.19,1,Kiriman melebihi kemampuan kebun,Titik saja; STD-B; SPPL,Cek ke lapangan
+P216,Tanjung Merbau,Pengepul D,Baik,1.22,1.22,APL,SHM,Ada,Belum,12,0,0,0,0,0,0.0,0.0,0.0,0.0,0.0,16.5,0,0,0,30,23.68,21.06,28.43,0,0,,SPPL,"Terima, lengkapi data"
+P217,Sungai Gelam,Pengepul F,Baik,2.11,2.0,APL,SKT desa,Belum,Belum,23,0,20,0,20,20,0.0,1.74,0.0,1.74,1.74,4.0,1,1,1,25,8.791,11.54,15.58,0,0,Bukaan baru sesudah 2020,STD-B; SPPL,Cek ke lapangan
+P218,Rantau Pinang,Pengepul C,Baik,2.57,2.55,APL,SHM,Ada,Ada,29,0,17,0,17,17,0.0,1.5,0.0,1.5,1.5,2.0,1,1,1,0,0.0,0.0,0.0,0,0,Bukaan baru sesudah 2020,,Cek ke lapangan
+P219,Batu Kelapa,Pengepul H,Luas tidak cocok,1.93,1.16,APL,SHM,Belum,Belum,13,0,0,0,0,0,0.0,0.0,0.0,0.0,0.0,11.4,0,0,0,26,15.514,14.05,18.97,0,0,,Luas tidak cocok; STD-B; SPPL,"Terima, lengkapi data"
+P220,Lubuk Meranti,Pengepul D,Titik saja,1.97,1.97,APL,SHM,Ada,Belum,21,0,0,0,0,0,0.0,0.0,0.0,0.0,0.0,19.9,0,0,0,30,31.981,26.84,36.23,0,0,,Titik saja; SPPL,"Terima, lengkapi data"
+P221,Tanjung Merbau,Pengepul E,Baik,1.58,1.57,APL,SKT desa,Belum,Belum,19,0,0,0,0,0,0.0,0.0,0.0,0.0,0.0,,0,0,0,0,0.0,0.0,0.0,0,0,,STD-B; SPPL,"Terima, lengkapi data"
+P222,Sungai Gelam,Pengepul F,Luas tidak cocok,2.11,1.27,APL,SHM,Ada,Ada,13,0,0,0,0,0,0.0,0.0,0.0,0.0,0.0,12.2,0,0,0,28,17.521,22.59,30.5,0,0,,Luas tidak cocok,"Terima, lengkapi data"
+P223,Rantau Pinang,Pengepul A,Petak ganda,2.27,2.42,APL,SHM,Belum,Belum,27,0,5,0,0,0,0.0,0.45,0.0,0.0,0.0,12.2,1,0,0,30,14.821,34.36,46.39,0,0,Petak ganda,STD-B; SPPL,Cek ke lapangan
+P224,Batu Kelapa,Pengepul B,Baik,1.6,1.55,APL,SHM,Belum,Ada,18,0,0,0,0,0,0.0,0.0,0.0,0.0,0.0,8.9,0,0,0,29,22.251,19.86,26.81,0,0,,STD-B,"Terima, lengkapi data"
+P225,Lubuk Meranti,Pengepul E,Luas tidak cocok,1.36,0.88,APL,SHM,Belum,Belum,10,0,0,0,0,0,0.0,0.0,0.0,0.0,0.0,18.2,0,0,0,26,12.849,14.93,20.16,0,0,,Luas tidak cocok; STD-B; SPPL,"Terima, lengkapi data"
+P226,Tanjung Merbau,Pengepul F,Baik,0.86,0.84,APL,Tidak ada,Belum,Belum,9,0,9,9,0,0,0.0,0.84,0.84,0.0,0.0,0.0,1,0,0,0,0.0,0.0,0.0,0,0,,STD-B; SPPL; Bukti hak tanah,"Terima, lengkapi data"
+P227,Sungai Gelam,Pengepul D,Baik,1.35,1.33,Hutan produksi,SKT desa,Belum,Ada,15,0,3,0,3,3,0.0,0.27,0.0,0.27,0.27,,1,1,1,0,0.0,0.0,0.0,0,0,Bukaan baru sesudah 2020; Di kawasan hutan,STD-B,Cek ke lapangan
+P228,Rantau Pinang,Pengepul A,Luas tidak cocok,2.36,1.59,APL,Tidak ada,Belum,Belum,18,0,0,0,0,0,0.0,0.0,0.0,0.0,0.0,9.3,0,0,0,28,29.988,26.28,35.48,0,0,,Luas tidak cocok; STD-B; SPPL; Bukti hak tanah,"Terima, lengkapi data"
+P229,Batu Kelapa,Pengepul A,Titik saja,2.35,2.35,APL,SHM,Belum,Belum,24,0,0,0,0,0,0.0,0.0,0.0,0.0,0.0,14.0,0,0,0,31,39.529,41.45,55.96,0,0,,Titik saja; STD-B; SPPL,"Terima, lengkapi data"
+P230,Lubuk Meranti,Pengepul D,Baik,1.54,1.55,Hutan produksi,SKT desa,Belum,Belum,18,0,13,1,12,12,0.0,1.12,0.09,1.03,1.03,7.3,1,1,1,28,11.337,10.82,14.61,0,0,Bukaan baru sesudah 2020; Di kawasan hutan,STD-B; SPPL,Cek ke lapangan
+P231,Tanjung Merbau,Pengepul G,Baik,2.61,2.57,APL,Tidak ada,Belum,Belum,30,0,0,0,0,0,0.0,0.0,0.0,0.0,0.0,15.4,0,0,0,25,48.949,44.16,59.62,0,0,,STD-B; SPPL; Bukti hak tanah,"Terima, lengkapi data"
+P232,Sungai Gelam,Pengepul A,Baik,2.59,2.57,APL,SKT desa,Ada,Belum,28,0,28,28,0,0,0.0,2.57,2.57,0.0,0.0,0.0,1,0,0,0,0.0,0.0,0.0,0,0,,SPPL,"Terima, lengkapi data"
+P233,Rantau Pinang,Pengepul H,Tumpang tindih,2.29,2.3,APL,SHM,Belum,Belum,26,0,0,0,0,0,0.0,0.0,0.0,0.0,0.0,15.2,0,0,0,28,24.956,27.14,36.64,0,0,Tumpang tindih,STD-B; SPPL,Cek ke lapangan
+P234,Batu Kelapa,Pengepul F,Baik,1.3,1.4,APL,Tidak ada,Ada,Ada,16,0,13,13,0,0,0.0,1.13,1.13,0.0,0.0,6.2,1,0,0,12,3.127,2.8,3.78,0,0,,Bukti hak tanah,"Terima, lengkapi data"
+P235,Lubuk Meranti,Pengepul A,Baik,1.31,1.28,APL,SKT desa,Ada,Ada,13,0,0,0,0,0,0.0,0.0,0.0,0.0,0.0,16.5,0,0,0,28,25.271,21.28,28.73,0,0,,,Terima
+P236,Tanjung Merbau,Pengepul H,Koordinat tertukar,1.93,1.98,APL,SKT desa,Ada,Belum,23,0,0,0,0,0,0.0,0.0,0.0,0.0,0.0,16.2,0,0,0,30,25.601,29.31,39.57,0,0,,Koordinat tertukar; SPPL,"Terima, lengkapi data"
+P237,Sungai Gelam,Pengepul D,Baik,1.27,1.27,APL,SKT desa,Ada,Ada,13,0,0,0,0,0,0.0,0.0,0.0,0.0,0.0,11.3,0,0,0,28,20.343,15.51,20.94,0,0,,,Terima
+P238,Rantau Pinang,Pengepul C,Titik saja,1.17,1.17,APL,SKT desa,Belum,Belum,12,0,0,0,0,0,0.0,0.0,0.0,0.0,0.0,27.0,0,0,0,26,16.703,13.85,18.7,0,0,,Titik saja; STD-B; SPPL,"Terima, lengkapi data"
+P239,Batu Kelapa,Pengepul E,Luas tidak cocok,5.83,3.35,APL,SHM,Belum,Ada,35,0,0,0,0,0,0.0,0.0,0.0,0.0,0.0,13.1,0,0,0,28,60.139,59.7,80.6,0,0,,Luas tidak cocok; STD-B,"Terima, lengkapi data"
+P240,Lubuk Meranti,Pengepul D,Baik,1.33,1.31,APL,SKT desa,Ada,Ada,14,0,0,0,0,0,0.0,0.0,0.0,0.0,0.0,22.0,0,0,0,27,19.347,19.28,26.03,0,0,,,Terima
+P241,Rantau Pinang,Pengepul F,Petak ganda,2.22,2.42,APL,SHM,Belum,Belum,27,0,5,0,0,0,0.0,0.45,0.0,0.0,0.0,12.2,1,0,0,28,16.006,34.36,46.39,0,0,Petak ganda,STD-B; SPPL,Cek ke lapangan
+P242,Sungai Gelam,Pengepul H,Petak ganda,2.03,2.11,APL,SHM,Ada,Ada,23,0,0,0,0,0,0.0,0.0,0.0,0.0,0.0,17.3,0,0,0,27,14.837,24.55,33.14,0,0,Petak ganda,,Cek ke lapangan
+P243,Batu Kelapa,Pengepul D,Petak ganda,2.07,1.99,APL,SKT desa,Ada,Belum,21,0,2,0,2,2,0.0,0.19,0.0,0.19,0.19,16.1,1,1,1,25,15.082,27.13,36.63,0,0,Bukaan baru sesudah 2020; Petak ganda,SPPL,Cek ke lapangan
+P244,Sungai Gelam,Pengepul E,Petak ganda,3.56,3.67,APL,SKT desa,Belum,Belum,38,2,7,2,5,5,0.19,0.68,0.19,0.48,0.48,12.9,1,1,1,29,21.163,45.56,61.51,0,0,Bukaan baru sesudah 2020; Petak ganda,STD-B; SPPL,Cek ke lapangan
+P245,Sungai Gelam,Pengepul E,Petak ganda,1.47,1.58,APL,Tidak ada,Belum,Belum,19,0,0,0,0,0,0.0,0.0,0.0,0.0,0.0,17.3,0,0,0,52,66.774,23.35,31.52,35.25,1,Kiriman melebihi kemampuan kebun; Petak ganda,STD-B; SPPL; Bukti hak tanah,Cek ke lapangan
+P246,Rantau Pinang,Pengepul E,Petak ganda,2.77,2.64,APL,SHM,Ada,Belum,30,0,0,0,0,0,0.0,0.0,0.0,0.0,0.0,13.4,0,0,0,28,17.294,45.65,61.63,0,0,Petak ganda,SPPL,Cek ke lapangan
+P247,Tanjung Merbau,Pengepul A,Tumpang tindih,2.01,2.01,APL,SHM,Ada,Ada,23,0,0,0,0,0,0.0,0.0,0.0,0.0,0.0,15.5,0,0,0,29,38.427,34.72,46.87,0,0,Tumpang tindih,,Cek ke lapangan
+P248,Batu Kelapa,Pengepul A,Tumpang tindih,2.35,2.35,APL,SKT desa,Ada,Belum,26,0,0,0,0,0,0.0,0.0,0.0,0.0,0.0,15.3,0,0,0,27,33.304,17.37,23.45,9.85,1,Kiriman melebihi kemampuan kebun; Tumpang tindih,SPPL,Cek ke lapangan
+P249,Rantau Pinang,Pengepul A,Tumpang tindih,2.32,2.32,APL,SKT desa,Belum,Belum,27,0,2,2,0,0,0.0,0.17,0.17,0.0,0.0,11.1,1,0,0,27,16.576,37.74,50.95,0,0,Tumpang tindih,STD-B; SPPL,Cek ke lapangan
+P250,Tanjung Merbau,Pengepul C,Tumpang tindih,0.99,0.99,APL,SKT desa,Belum,Ada,11,0,1,0,1,1,0.0,0.09,0.0,0.09,0.09,14.5,0,0,0,29,11.337,11.31,15.27,0,0,Tumpang tindih,STD-B,Cek ke lapangan
+P251,Rantau Pinang,Pengepul F,Tumpang tindih,1.24,1.24,APL,SKT desa,Belum,Belum,12,0,0,0,0,0,0.0,0.0,0.0,0.0,0.0,11.0,0,0,0,26,13.822,21.64,29.21,0,0,Tumpang tindih,STD-B; SPPL,Cek ke lapangan
+P252,Sungai Gelam,Pengepul C,Tumpang tindih,1.34,1.34,APL,Tidak ada,Belum,Belum,15,0,0,0,0,0,0.0,0.0,0.0,0.0,0.0,19.6,0,0,0,27,13.327,21.48,29.0,0,0,Tumpang tindih,STD-B; SPPL; Bukti hak tanah,Cek ke lapangan
+P253,Rantau Pinang,Pengepul H,Tumpang tindih,2.3,2.3,APL,SHM,Belum,Belum,25,0,0,0,0,0,0.0,0.0,0.0,0.0,0.0,17.4,0,0,0,28,23.335,30.49,41.16,0,0,Tumpang tindih,STD-B; SPPL,Cek ke lapangan
